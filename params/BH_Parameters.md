@@ -1,5 +1,3 @@
-# BH
-
 ## BH.lum
 
 Multi-line description, must keep indentation.

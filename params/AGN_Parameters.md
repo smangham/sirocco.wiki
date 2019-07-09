@@ -1,5 +1,3 @@
-# AGN
-
 ## AGN.power\_law\_cutoff
 An advanced option - this is a low frequency cutoff for an AGN power law
 spectrum. It prevents the powerlaw being applied to low frequencies and
@@ -13,7 +11,7 @@ giving an odd SED.
 
 **Parent(s):**
 
--   [BH.radiation](./BH.autogen.md#BH.radiation): `True`
+-   [BH.radiation](./BH.autogen.md#bhradiation): `True`
 
 **File:** setup\_star\_bh.c
 
@@ -29,7 +27,7 @@ negative value
 
 **Parent(s):**
 
--   [BH.radiation](./BH.autogen.md#BH.radiation): `True`
+-   [BH.radiation](./BH.autogen.md#bhradiation): `True`
 
 **File:** setup\_star\_bh.c
 
