@@ -18,10 +18,8 @@ Multi-line description, must keep indentation.
 ## BH.rad\_type\_to\_make\_wind
 
 Multi-line description, must keep indentation.
-<table>
-  <tr><th>Type</th><td>Enumerator</td></tr>
-  <tr><th>Values</th><td>Plorf</td></tr>
-</table>
+
+**Type:** Enumerator
 
 **Values:**
 <dl>
@@ -41,7 +39,7 @@ Multi-line description, must keep indentation.
   <dd>Multi-line description, must keep indentation.</dd>
 </dl>
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/source/setup_star_bh.c)
 
 ## BH.power\_law\_index
 
