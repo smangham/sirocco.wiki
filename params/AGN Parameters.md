@@ -18,8 +18,9 @@ giving an odd SED.
 ## AGN.power_law_index
 
 The exponent alpha in a power law SED applied to an AGN central source
-of the form L\_nu=K nu\*\*alpha
+of the form
 
+![L_\nu=K\nu^{\alpha}](https://latex.codecogs.com/gif.latex?L_{nu}=K\nu^\alpha)
 **Type:** Double
 
 **Values:** Any - but sign is not assumed, so for negative index use a
@@ -34,7 +35,8 @@ negative value
 ## AGN.bremsstrahlung\_alpha
 
 The frequency exponent alpha in bremstrahlung SED of the form
-L\_nu=nu\*\*alpha exp(-hnu/kT)
+
+![L_\nu=\nu^{\alpha}e^{-h\nu/KT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha}e^{-h\nu/KT})
 
 **Type:** Double
 
