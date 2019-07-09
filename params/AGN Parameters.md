@@ -1,4 +1,4 @@
-## AGN.power\_law\_cutoff
+## AGN.power_law_cutoff
 An advanced option - this is a low frequency cutoff for an AGN power law
 spectrum. It prevents the powerlaw being applied to low frequencies and
 giving an odd SED.
@@ -13,9 +13,9 @@ giving an odd SED.
 
 -   [[BH.radiation|BH Parameters#bhradiation]]: `True`
 
-**File:** setup\_star\_bh.c
+**File:** setup_star_bh.c
 
-## AGN.power\_law\_index
+## AGN.power_law_index
 
 The exponent alpha in a power law SED applied to an AGN central source
 of the form L\_nu=K nu\*\*alpha
