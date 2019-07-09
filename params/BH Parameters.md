@@ -13,7 +13,7 @@ Multi-line description, must keep indentation.
 -   `bh.rad_type_to_make_wind`{.interpreted-text role="ref"}: `brems`,
     `cloudy`, `model`, `power`
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## BH.rad\_type\_to\_make\_wind
 
@@ -39,7 +39,7 @@ Multi-line description, must keep indentation.
   <dd>Multi-line description, must keep indentation.</dd>
 </dl>
 
-**File:** [setup_star_bh.c](https://github.com/agnwinds/python/source/setup_star_bh.c)
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## BH.power\_law\_index
 
@@ -54,7 +54,7 @@ Multi-line description, must keep indentation.
 -   `BH.rad_type_to_make_wind`{.interpreted-text role="ref"}: `cloudy`,
     `power`
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## BH.blackbody\_temp
 
@@ -70,7 +70,7 @@ Multi-line description, must keep indentation.
 
 -   `BH.rad_type_to_make_wind`{.interpreted-text role="ref"}: bb
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## BH.power\_law\_cutoff
 
@@ -86,7 +86,7 @@ Adds a low-frequency cutoff to the power law spectrum.
 
 -   `BH.rad_type_to_make_wind`{.interpreted-text role="ref"}: power
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## BH.rad\_type\_in\_final\_spectrum
 
@@ -126,7 +126,7 @@ Whether or not the BH/AGN should radiate.
 
 -   `System_type`{.interpreted-text role="ref"}: agn
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## BH.geometry\_for\_pl\_source
 
@@ -148,4 +148,4 @@ sphere
 
 -   `bh.radiation`{.interpreted-text role="ref"}: `True`
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)

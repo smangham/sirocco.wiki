@@ -30,7 +30,7 @@ negative value
 
 -   [[BH.radiation|BH Parameters#bhradiation]]: `True`
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## AGN.bremsstrahlung\_alpha
 
@@ -46,7 +46,7 @@ negative
 
 -   `BH.rad_type_to_make_wind`{.interpreted-text role="ref"}: brems
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 ## AGN.bremsstrahlung\_temp
 
@@ -63,7 +63,8 @@ exp(-hnu/kT)
 
 -   `BH.rad_type_to_make_wind`{.interpreted-text role="ref"}: brems
 
-**File:** setup\_star\_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
+
 
 ## AGN.lamp\_post\_height
 
@@ -78,7 +79,6 @@ the axes of the central object.
 
 **Parent(s):**
 
--   [BH.geometry_for_pl_source]():
-    lamp\_post
+-   [BH.geometry_for_pl_source](): `lamp_post`
 
-**File:** setup\_star\_bh.c
+  **File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
