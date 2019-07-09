@@ -22,26 +22,22 @@ Multi-line description, must keep indentation.
 **Type:** Enumerator
 
 **Values:**
+<dl>
+  <dt>bb</dt>
+  <dd>Multi-line description, must keep indentation.</dd>
 
-bb
+  <dt>brems</dt>
+  <dd>Multi-line description, must keep indentation.</dd>
 
-:   Multi-line description, must keep indentation.
+  <dt>cloudy</dt>
+  <dd>Multi-line description, must keep indentation.</dd>
 
-brems
+  <dt>models</dt>
+  <dd>Multi-line description, must keep indentation.</dd>
 
-:   Multi-line description, must keep indentation.
-
-cloudy
-
-:   Multi-line description, must keep indentation.
-
-models
-
-:   Multi-line description, must keep indentation.
-
-power
-
-:   Multi-line description, must keep indentation.
+  <dt>power</dt>
+  <dd>Multi-line description, must keep indentation.</dd>
+</dl>
 
 **File:** setup\_star\_bh.c
 
