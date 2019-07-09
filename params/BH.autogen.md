@@ -1,9 +1,6 @@
----
-title: BH
----
+# BH
 
-BH.lum
-======
+## BH.lum
 
 Multi-line description, must keep indentation.
 
@@ -20,8 +17,7 @@ Multi-line description, must keep indentation.
 
 **File:** setup\_star\_bh.c
 
-BH.rad\_type\_to\_make\_wind
-============================
+## BH.rad\_type\_to\_make\_wind
 
 Multi-line description, must keep indentation.
 
@@ -51,8 +47,7 @@ power
 
 **File:** setup\_star\_bh.c
 
-BH.power\_law\_index
---------------------
+## BH.power\_law\_index
 
 Multi-line description, must keep indentation.
 
@@ -67,8 +62,7 @@ Multi-line description, must keep indentation.
 
 **File:** setup\_star\_bh.c
 
-BH.blackbody\_temp
-------------------
+## BH.blackbody\_temp
 
 Multi-line description, must keep indentation.
 
@@ -84,8 +78,7 @@ Multi-line description, must keep indentation.
 
 **File:** setup\_star\_bh.c
 
-BH.power\_law\_cutoff
----------------------
+## BH.power\_law\_cutoff
 
 Adds a low-frequency cutoff to the power law spectrum.
 
@@ -101,8 +94,7 @@ Adds a low-frequency cutoff to the power law spectrum.
 
 **File:** setup\_star\_bh.c
 
-BH.rad\_type\_in\_final\_spectrum
-=================================
+## BH.rad\_type\_in\_final\_spectrum
 
 Multi-line description, must keep indentation.
 
@@ -129,8 +121,8 @@ power
 
 **File:** python.c
 
-BH.radiation
-============
+## BH.radiation
+
 
 Whether or not the BH/AGN should radiate.
 
@@ -142,8 +134,7 @@ Whether or not the BH/AGN should radiate.
 
 **File:** setup\_star\_bh.c
 
-BH.geometry\_for\_pl\_source
-============================
+## BH.geometry\_for\_pl\_source
 
 Multi-line description, must keep indentation.
 

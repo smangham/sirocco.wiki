@@ -1,10 +1,6 @@
----
-title: AGN
----
+# AGN
 
-AGN.power\_law\_cutoff
-======================
-
+## AGN.power\_law\_cutoff
 An advanced option - this is a low frequency cutoff for an AGN power law
 spectrum. It prevents the powerlaw being applied to low frequencies and
 giving an odd SED.
@@ -17,12 +13,11 @@ giving an odd SED.
 
 **Parent(s):**
 
--   `BH.radiation`{.interpreted-text role="ref"}: `True`
+-   [BH.radiation](./BH.autogen.md#BH.radiation): `True`
 
 **File:** setup\_star\_bh.c
 
-AGN.power\_law\_index
-=====================
+## AGN.power\_law\_index
 
 The exponent alpha in a power law SED applied to an AGN central source
 of the form L\_nu=K nu\*\*alpha
@@ -34,12 +29,11 @@ negative value
 
 **Parent(s):**
 
--   `BH.radiation`{.interpreted-text role="ref"}: `True`
+-   [BH.radiation](./BH.autogen.md#BH.radiation): `True`
 
 **File:** setup\_star\_bh.c
 
-AGN.bremsstrahlung\_alpha
-=========================
+## AGN.bremsstrahlung\_alpha
 
 The frequency exponent alpha in bremstrahlung SED of the form
 L\_nu=nu\*\*alpha exp(-hnu/kT)
@@ -55,8 +49,7 @@ negative
 
 **File:** setup\_star\_bh.c
 
-AGN.bremsstrahlung\_temp
-========================
+## AGN.bremsstrahlung\_temp
 
 The temperature T in bremstrahlung SED of the form L\_nu=nu\*\*alpha
 exp(-hnu/kT)
@@ -73,8 +66,7 @@ exp(-hnu/kT)
 
 **File:** setup\_star\_bh.c
 
-AGN.lamp\_post\_height
-======================
+## AGN.lamp\_post\_height
 
 Generates the AGN/BH source from two points, located symmetrically above
 the axes of the central object.
@@ -87,7 +79,7 @@ the axes of the central object.
 
 **Parent(s):**
 
--   `BH.geometry_for_pl_source`{.interpreted-text role="ref"}:
+-   [BH.geometry_for_pl_source]():
     lamp\_post
 
 **File:** setup\_star\_bh.c
