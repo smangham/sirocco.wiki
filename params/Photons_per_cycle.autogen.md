@@ -1,9 +1,8 @@
-=================
-Photons_per_cycle
-=================
+---
+subtitle: 'Photons\_per\_cycle'
+title: 'Photons\_per\_cycle'
+---
 
-Photons_per_cycle
-=================
 Multi-line description, must keep indentation.
 
 **Type:** Double
@@ -11,5 +10,3 @@ Multi-line description, must keep indentation.
 **Values:** Greater than 0
 
 **File:** setup.c
-
-

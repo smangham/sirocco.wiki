@@ -1,13 +1,10 @@
-===============
-Spectrum_cycles
-===============
+---
+subtitle: 'Spectrum\_cycles'
+title: 'Spectrum\_cycles'
+---
 
-Spectrum_cycles
-===============
 Multi-line description, must keep indentation.
 
 **Type:** Integer
 
 **File:** setup.c
-
-
