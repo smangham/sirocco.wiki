@@ -11,7 +11,7 @@ giving an odd SED.
 
 **Parent(s):**
 
--   [BH.radiation](BH\ Parameters#bhradiation): `True`
+-   [[BH.radiation|BH Parameters#bhradiation]]: `True`
 
 **File:** setup\_star\_bh.c
 
@@ -27,7 +27,7 @@ negative value
 
 **Parent(s):**
 
--   [BH.radiation](BH\ Parameters#bhradiation): `True`
+-   [[BH.radiation|BH Parameters#bhradiation]]: `True`
 
 **File:** setup\_star\_bh.c
 
