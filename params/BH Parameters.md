@@ -18,8 +18,10 @@ Multi-line description, must keep indentation.
 ## BH.rad\_type\_to\_make\_wind
 
 Multi-line description, must keep indentation.
-
-**Type:** Enumerator
+<table>
+  <tr><th>Type</th><td>Enumerator</td></tr>
+  <tr><th>Values</th><td>Plorf</td></tr>
+</table>
 
 **Values:**
 <dl>
