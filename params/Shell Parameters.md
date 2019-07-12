@@ -17,6 +17,7 @@ Greater than or equal to 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``shell``
+
 **File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
@@ -36,6 +37,7 @@ Greater than [[Shell.wind.radmin|Shell Parameters#shellwindradmin]]
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``shell``
+
 **File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
@@ -57,6 +59,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``shell``
+
 **File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
@@ -79,6 +82,7 @@ Greater than or equal to 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``shell``
+
 **File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
@@ -99,6 +103,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``shell``
+
 **File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
@@ -116,6 +121,7 @@ Greater than or equal to 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``shell``
+
 **File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 

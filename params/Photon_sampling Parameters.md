@@ -45,6 +45,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: ``user_bands``
+
 **File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 
@@ -110,6 +111,7 @@ Greater than [[Photon_sampling.low_energy_limit|Photon_sampling Parameters#photo
 ##### Parent(s)
 
 * [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: ``user_bands``
+
 **File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 
@@ -131,6 +133,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: ``user_bands``
+
 **File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 

@@ -18,6 +18,7 @@ Between 0 and 1
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 * [[System_type|System_type Parameters#system_type]]: ``binary``
+
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
@@ -147,6 +148,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
@@ -170,6 +172,7 @@ Condition e.g. greater than 0 or list e.g. [1, 2, 5]
 ##### Parent(s)
 
 * [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
@@ -193,6 +196,7 @@ Between 0, and 360 or -180 to 180
 ##### Parent(s)
 
 * [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
@@ -216,6 +220,7 @@ Within the z range of the model
 ##### Parent(s)
 
 * [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 

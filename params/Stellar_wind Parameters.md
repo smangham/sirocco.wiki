@@ -15,6 +15,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``star``
+
 **File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
@@ -35,6 +36,7 @@ Greater than or equal to [[Central_object.radius|Central_object Parameters#centr
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``star``
+
 **File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
@@ -54,6 +56,7 @@ Greater than or equal to [[Stellar_wind.radmin|Stellar_wind Parameters#stellar_w
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``star``
+
 **File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
@@ -71,6 +74,7 @@ Greater than or equal to 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``star``
+
 **File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
@@ -92,6 +96,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``star``
+
 **File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
@@ -111,6 +116,7 @@ Condition e.g. greater than 0 or list e.g. [1, 2, 5]
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``star``
+
 **File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 

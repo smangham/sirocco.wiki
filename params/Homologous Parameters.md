@@ -15,6 +15,7 @@ Greater than or equal to [[Central_object.radius|Central_object Parameters#centr
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+
 **File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
@@ -34,6 +35,7 @@ Greater than [[Homologous.radmin|Homologous Parameters#homologousradmin]]
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+
 **File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
@@ -51,6 +53,7 @@ Greater than 0 for a density that declines with radius
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+
 **File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
@@ -70,6 +73,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+
 **File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
@@ -92,6 +96,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+
 **File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 

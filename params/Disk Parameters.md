@@ -111,6 +111,7 @@ The mass transfer rate in the disk when considering a standard Shakura-disk.
 ##### Parent(s)
 
 * [[Disk.temperature.profile|Disk Parameters#disktemperatureprofile]]: ``standard``
+
 **File:** [setup_disk.c](https://github.com/agnwinds/python/blob/master/source/setup_disk.c)
 
 
@@ -125,6 +126,7 @@ contains the desired profile.
 ##### Parent(s)
 
 * [[Disk.temperature.profile|Disk Parameters#disktemperatureprofile]]: ``readin``
+
 **File:** [setup_disk.c](https://github.com/agnwinds/python/blob/master/source/setup_disk.c)
 
 
@@ -143,6 +145,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Disk.type|Disk Parameters#disktype]]: ``vertically.extended``
+
 **File:** [setup_disk.c](https://github.com/agnwinds/python/blob/master/source/setup_disk.c)
 
 
@@ -160,6 +163,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Disk.type|Disk Parameters#disktype]]: ``vertically.extended``
+
 **File:** [setup_disk.c](https://github.com/agnwinds/python/blob/master/source/setup_disk.c)
 
 

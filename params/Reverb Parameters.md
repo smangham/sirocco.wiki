@@ -55,7 +55,8 @@ Greater than or equal to 0
 
 ##### Parent(s)
 
-* [[Reverb.type|Reverb Parameters#reverbtype]]: ``matom``* [[Line_transfer|Line_transfer Parameters#line_transfer]]: ``macro_atoms``, ``macro_atoms_thermal_trapping``
+* [[Reverb.type|Reverb Parameters#reverbtype]]: ``matom``
+* [[Line_transfer|Line_transfer Parameters#line_transfer]]: ``macro_atoms``, ``macro_atoms_thermal_trapping``
 
 
 **File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)

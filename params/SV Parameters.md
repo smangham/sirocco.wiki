@@ -16,6 +16,7 @@ Greater than sv.thetamin
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -36,6 +37,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -58,6 +60,7 @@ Greater than or equal to [[Central_object.radius|Central_object Parameters#centr
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -80,6 +83,7 @@ Greater than or equal to [[sv.diskmin|sv Parameters#svdiskmin]] (inner radius di
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -100,6 +104,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -117,6 +122,7 @@ Greater than or equal to 0. 0 sets a uniform mass loss rate.
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -136,6 +142,7 @@ Multi-line description, must keep indentation.
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -178,6 +185,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
@@ -199,6 +207,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``SV``
+
 **File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 

@@ -9,6 +9,7 @@ the radiation sources, or to extract spectra from different inclinations)
 ##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``previous``
+
 **File:** [python.c](https://github.com/agnwinds/python/blob/master/source/python.c)
 
 
@@ -49,6 +50,7 @@ set Wind_ionization to 2 (fixed). This file has format
 ##### Parent(s)
 
 * [[Wind.ionization|Wind Parameters#windionization]]: ``fixed``
+
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
@@ -266,6 +268,7 @@ required).
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``imported``
+
 **File:** [import.c](https://github.com/agnwinds/python/blob/master/source/import.c)
 
 

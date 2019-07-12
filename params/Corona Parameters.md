@@ -15,6 +15,7 @@ Greater than [[Central_object.radius|Central_object Parameters#central_objectrad
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``corona``
+
 **File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
@@ -35,6 +36,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``corona``
+
 **File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
@@ -55,6 +57,7 @@ Greater than [[Central_object.radius|Central_object Parameters#central_objectrad
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``corona``
+
 **File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
@@ -75,6 +78,7 @@ Greater than that the radius of the central object
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``corona``
+
 **File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
@@ -95,6 +99,7 @@ Greater than 0
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``corona``
+
 **File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
@@ -119,6 +124,7 @@ Any, 0 implies no radial velocity.
 ##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``corona``
+
 **File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
