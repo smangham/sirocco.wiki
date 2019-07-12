@@ -251,9 +251,7 @@ Greater than 0
 * [[Wind.type|Wind Parameters#windtype]]: ``knigge``, ``SV``
 
 
-**File:** [['knigge.c', 'sv.c']](https://github.com/agnwinds/python/blob/master/source/knigge.c)
-, [['knigge.c', 'sv.c']](https://github.com/agnwinds/python/blob/master/source/sv.c)
-
+**File:** [['knigge.c', 'sv.c']](https://github.com/agnwinds/python/blob/master/source/knigge.c), [['knigge.c', 'sv.c']](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 ### Wind.model2import
