@@ -13,38 +13,54 @@ while thermal trapping macro-atom mode is recommended for macro-atom runs.
 
 ##### Values
 
-<dl>    <dt>pure_abs</dt>    <dd>*Pure absorption*
+<dl>
+    <dt>pure_abs</dt>
+    <dd>*Pure absorption*
 
 The pure absortion approximation.
-</dd>    <dt>pure_scat</dt>    <dd>*Pure scattering*
+</dd>
+    <dt>pure_scat</dt>
+    <dd>*Pure scattering*
 
 The pure scattering approximation.
-</dd>    <dt>sing_scat</dt>    <dd>*Single scattering*
+</dd>
+    <dt>sing_scat</dt>
+    <dd>*Single scattering*
 
 The single scattering approximation.
-</dd>    <dt>escape_prob</dt>    <dd>*Escape probability*
+</dd>
+    <dt>escape_prob</dt>
+    <dd>*Escape probability*
 
 Resonance scattering and electron scattering is dealt with isotropically.
 free-free, compton and bound-free opacities attenuate the weight of the photon
 wind emission produces additional photons, which have their directions chosen isotropically.
 The amount of radiation produced is attenuated by the escape probability.
-</dd>    <dt>thermal_trapping</dt>    <dd>*Escape probability + anisotropic scattering*
+</dd>
+    <dt>thermal_trapping</dt>
+    <dd>*Escape probability + anisotropic scattering*
 
 We use the 'thermal trapping method' to choose an
 anistropic direction when an r-packet deactivation
 or scatter occurs.
-</dd>    <dt>macro_atoms</dt>    <dd>*Macro-atoms*
+</dd>
+    <dt>macro_atoms</dt>
+    <dd>*Macro-atoms*
 
 use macro-atom line transfer.
 Packets are indivisible and thus all opacities are dealt with by activate a macro-atom, scattering,
 or creating a k-packet.
 the new direction following electron scattering or deactivation of
 a macro atom is chosen isotropically.
-</dd>    <dt>macro_atoms_thermal_trapping</dt>    <dd>*Macro-atoms + anisotropic scattering*
+</dd>
+    <dt>macro_atoms_thermal_trapping</dt>
+    <dd>*Macro-atoms + anisotropic scattering*
 
 as macro_atoms, but we use the 'thermal trapping method' to choose an anistropic direction
 when an r-packet deactivation or scatter occurs.
-</dd></dl>
-**File:** setup_line_transfer.c
+</dd>
+</dl>
+
+**File:** [setup_line_transfer.c](https://github.com/agnwinds/python/blob/master/source/setup_line_transfer.c)
 
 

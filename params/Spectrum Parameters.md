@@ -13,14 +13,12 @@ primary
 
 Between 0 and 1
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
-* [[System_type|System_type Parameters#system_type]]: binary
-
-
-**File:** setup.c
+* [[System_type|System_type Parameters#system_type]]: ``binary``
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Spectrum.no_observers
@@ -34,12 +32,12 @@ will be extracted.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ## Spectrum.angle
@@ -57,12 +55,12 @@ for each desired incliniation
 
 0 to 90 degrees, where 0 is normal to the disk and 90 is on the disk plane
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Spectrum.no_observers|Spectrum Parameters#spectrumno_observers]]: Greater than 0. Once per observer.
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Spectrum.wavemin
@@ -78,12 +76,12 @@ The minimum wavelength of the final spectra in Angstroms
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Spectrum.select_photons_by_position
@@ -96,12 +94,12 @@ its cylindrical coordinates.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ## Spectrum.select_location
@@ -115,13 +113,23 @@ where the photons was created or where it last scattered
 
 ##### Values
 
-<dl>    <dt>all</dt>    <dd>Select photons regardless of where they are generated</dd>    <dt>below_disk</dt>    <dd>Select only photons generated from below (-z) the disk</dd>    <dt>above_disk</dt>    <dd>Select only photons orginating above the disk</dd>    <dt>spherical_region</dt>    <dd>Select photons by defining a spherical region</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>all</dt>
+    <dd>Select photons regardless of where they are generated</dd>
+    <dt>below_disk</dt>
+    <dd>Select only photons generated from below (-z) the disk</dd>
+    <dt>above_disk</dt>
+    <dd>Select only photons orginating above the disk</dd>
+    <dt>spherical_region</dt>
+    <dd>Select photons by defining a spherical region</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Spectrum.select_photons_by_position|Spectrum Parameters#spectrumselect_photons_by_position]]: ``True``
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ### Spectrum.select_r
@@ -138,12 +146,10 @@ photons are to be extracted. select_r defines the radius of the spherical region
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: spherical_region
-
-
-**File:** setup.c
+* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ### Spectrum.select_rho
@@ -163,12 +169,10 @@ of the region.
 
 Condition e.g. greater than 0 or list e.g. [1, 2, 5]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: spherical_region
-
-
-**File:** setup.c
+* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ### Spectrum.select_azimuth
@@ -188,12 +192,10 @@ just from photons that originate or scatter int he region
 
 Between 0, and 360 or -180 to 180
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: spherical_region
-
-
-**File:** setup.c
+* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ### Spectrum.select_z
@@ -213,12 +215,10 @@ of the region.
 
 Within the z range of the model
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: spherical_region
-
-
-**File:** setup.c
+* [[Spectrum.select_location|Spectrum Parameters#spectrumselect_location]]: ``spherical_region``
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Spectrum.type
@@ -231,13 +231,21 @@ frequency bin.
 
 ##### Values
 
-<dl>    <dt>flambda</dt>    <dd>λF(λ)</dd>    <dt>fnu</dt>    <dd>νF(ν)</dd>    <dt>basic</dt>    <dd>F(λ)</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>flambda</dt>
+    <dd>λF(λ)</dd>
+    <dt>fnu</dt>
+    <dd>νF(ν)</dd>
+    <dt>basic</dt>
+    <dd>F(λ)</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Spectrum.live_or_die
@@ -253,13 +261,19 @@ diagnostic mode.
 
 ##### Values
 
-<dl>    <dt>live.or.die</dt>    <dd>Count only those photons that escape within a small angle range towards the observer</dd>    <dt>extract</dt>    <dd>Extract a component of all photons that scatter towards the observer</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>live.or.die</dt>
+    <dd>Count only those photons that escape within a small angle range towards the observer</dd>
+    <dt>extract</dt>
+    <dd>Extract a component of all photons that scatter towards the observer</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Spectrum.select_specific_no_of_scatters_in_spectra
@@ -271,12 +285,12 @@ disk, only photons which have scttered, etc.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ## Spectrum.select_scatters
@@ -294,12 +308,12 @@ n is < 0 then photons with n or greater scattters will be extracted.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Spectrum.select_specific_no_of_scatters_in_spectra|Spectrum Parameters#spectrumselect_specific_no_of_scatters_in_spectra]]: ``True``
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Spectrum.wavemax
@@ -313,12 +327,16 @@ The maximum wavelength of the detailed spectra that are to be produced
 
 ##### Values
 
-<dl>    <dt>Spectrum.wavemin</dt>    <dd>Greater than</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>Spectrum.wavemin</dt>
+    <dd>Greater than</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Spectrum_cycles|Spectrum_cycles Parameters#spectrum_cycles]]: Greater than or equal to 0
 
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 

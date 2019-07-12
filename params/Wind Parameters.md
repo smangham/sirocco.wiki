@@ -6,12 +6,10 @@ the radiation sources, or to extract spectra from different inclinations)
 ##### Type
  String
 
-**Parent(s):**
+##### Parent(s)
 
-* [[System_type|System_type Parameters#system_type]]: previous
-
-
-**File:** python.c
+* [[System_type|System_type Parameters#system_type]]: ``previous``
+**File:** [python.c](https://github.com/agnwinds/python/blob/master/source/python.c)
 
 
 # Wind.ionization
@@ -22,15 +20,31 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>    <dt>LTE_te</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>LTE_tr</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>ML93</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>fixed</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>matrix_bb</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>matrix_pow</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>on.the.spot</dt>    <dd>Multi-line description, must keep indentation.
-</dd></dl>
-**File:** setup.c
+<dl>
+    <dt>LTE_te</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>LTE_tr</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>ML93</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>fixed</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>matrix_bb</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>matrix_pow</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>on.the.spot</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+</dl>
+
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 ## Wind.fixed_concentrations_file
@@ -41,12 +55,10 @@ set Wind_ionization to 2 (fixed). This file has format
 ##### Type
  String
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.ionization|Wind Parameters#windionization]]: fixed
-
-
-**File:** setup.c
+* [[Wind.ionization|Wind Parameters#windionization]]: ``fixed``
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 
 # Wind.radiation
@@ -55,7 +67,7 @@ Whether or not the wind should radiate.
 ##### Type
  Boolean (yes/no)
 
-**File:** python.c
+**File:** [python.c](https://github.com/agnwinds/python/blob/master/source/python.c)
 
 
 # Wind.number_of_components
@@ -72,12 +84,12 @@ of the wind.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``star``, ``binary``, ``agn``
 
 
-**File:** python.c
+**File:** [python.c](https://github.com/agnwinds/python/blob/master/source/python.c)
 
 
 ## Wind.t.init
@@ -93,12 +105,12 @@ Starting temperature of the wind.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than 0. Once per domain.
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 ## Wind.coord_system
@@ -109,13 +121,23 @@ The coordinate system used for a describing a component of the wind.
 
 ##### Values
 
-<dl>    <dt>spherical</dt>    <dd>Spherical</dd>    <dt>cylindrical</dt>    <dd>Cylindrical</dd>    <dt>polar</dt>    <dd>Spherical polar</dd>    <dt>cyl_var</dt>    <dd>Cylindrical varying z</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>spherical</dt>
+    <dd>Spherical</dd>
+    <dt>cylindrical</dt>
+    <dd>Cylindrical</dd>
+    <dt>polar</dt>
+    <dd>Spherical polar</dd>
+    <dt>cyl_var</dt>
+    <dd>Cylindrical varying z</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than 0. Once per wind.
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 ## Wind.radmax
@@ -129,14 +151,14 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-Greater than :ref:`Central_object.radius` and any minimum wind radii in the system.
+Greater than [[Central_object.radius|Central_object Parameters#central_objectradius]] and any minimum wind radii in the system.
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than 0. Once per domain.
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 ## Wind.filling_factor
@@ -151,12 +173,12 @@ Matthews et al. (2016), 2016MNRAS.458..293M. Asked once per domain.
 
 0 < f <= 1, where 1 is a fully smooth wind.
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than 0. Once per domain.
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 ## Wind.dim.in.z_or_theta.direction
@@ -177,14 +199,14 @@ will be queried for this value mulitple times, one for each domain
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than 0. Once per wind.
 
 * [[Wind.type|Wind Parameters#windtype]]: Not imported
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 ## Wind.type
@@ -195,22 +217,42 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>    <dt>SV</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>corona</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>homologous</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>hydro</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>imported</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>kwd</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>shell</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>star</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>yso</dt>    <dd>Multi-line description, must keep indentation.
-</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>SV</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>corona</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>homologous</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>hydro</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>imported</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>kwd</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>shell</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>star</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>yso</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than 0. Once per domain.
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 ### Wind.mdot
@@ -226,12 +268,12 @@ Multi-line description, must keep indentation.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Wind.type|Wind Parameters#windtype]]: ``knigge``, ``SV``
 
 
-**File:** ['knigge.c', 'sv.c']
+**File:** [['knigge.c', 'sv.c']](https://github.com/agnwinds/python/blob/master/source/knigge.c), [['knigge.c', 'sv.c']](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 ### Wind.model2import
@@ -243,12 +285,10 @@ required).
 ##### Type
  String
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: imported
-
-
-**File:** import.c
+* [[Wind.type|Wind Parameters#windtype]]: ``imported``
+**File:** [import.c](https://github.com/agnwinds/python/blob/master/source/import.c)
 
 
 ## Wind.dim.in.x_or_r.direction
@@ -269,13 +309,13 @@ will be queried for this value mulitple times, one for each domain
 
 Greater than or equal to 4, to allow for boundaries.
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than or equal to 0. Once per wind.
 
 * [[Wind.type|Wind Parameters#windtype]]: Not imported
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 

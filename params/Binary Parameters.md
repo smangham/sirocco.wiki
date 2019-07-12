@@ -13,12 +13,10 @@ see the effects of eclipses on the system
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[System_type|System_type Parameters#system_type]]: binary
-
-
-**File:** setup_star_bh.c
+* [[System_type|System_type Parameters#system_type]]: ``binary``
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 # Binary.period
@@ -37,11 +35,9 @@ a secondary also initializes the outer radius of the disk.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[System_type|System_type Parameters#system_type]]: binary
-
-
-**File:** setup_star_bh.c
+* [[System_type|System_type Parameters#system_type]]: ``binary``
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 

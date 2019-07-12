@@ -12,12 +12,10 @@ Caster and Lamemers prescription for a stellar wind.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: star
-
-
-**File:** stellar_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``star``
+**File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
 # Stellar_wind.radmin
@@ -32,14 +30,12 @@ radius of the star.
 
 ##### Values
 
-Greater than or equal to :ref:`Central_object.radius`
+Greater than or equal to [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: star
-
-
-**File:** stellar_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``star``
+**File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
 # Stellar_wind.radmax
@@ -53,14 +49,12 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-Greater than or equal to :ref:`Stellar_wind.radmin`
+Greater than or equal to [[Stellar_wind.radmin|Stellar_wind Parameters#stellar_windradmin]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: star
-
-
-**File:** stellar_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``star``
+**File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
 # Stellar_wind.acceleration_exponent
@@ -74,12 +68,10 @@ v(r)=v_o + (v_inf - v_o) (1+R_s/r)**beta
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: star
-
-
-**File:** stellar_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``star``
+**File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
 # Stellar_wind.v_infinity
@@ -97,12 +89,10 @@ v(r)=v_o + (v_inf - v_o) (1+R_s/r)**beta
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: star
-
-
-**File:** stellar_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``star``
+**File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 
 # Stellar_wind.vbase
@@ -118,11 +108,9 @@ Multi-line description, must keep indentation.
 
 Condition e.g. greater than 0 or list e.g. [1, 2, 5]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: star
-
-
-**File:** stellar_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``star``
+**File:** [stellar_wind.c](https://github.com/agnwinds/python/blob/master/source/stellar_wind.c)
 
 

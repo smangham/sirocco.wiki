@@ -9,6 +9,6 @@ these are cycles to determine the ionization and thermal state of the wind
 
 Greater than 0
 
-**File:** setup.c
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 

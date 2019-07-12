@@ -5,7 +5,7 @@ an output file.
 ##### Type
  Boolean (yes/no)
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 # Diag.adjust_grid
@@ -15,12 +15,12 @@ for the logarithmic grid. Advanced command.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Wind.number_of_components|Wind Parameters#windnumber_of_components]]: Greater than 0. Once per domain.
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 # Diag.extra
@@ -32,7 +32,7 @@ the resonant scatters in the wind
 ##### Type
  Boolean (yes/no)
 
-**File:** python.c
+**File:** [python.c](https://github.com/agnwinds/python/blob/master/source/python.c)
 
 
 ## Diag.save_cell_statistics
@@ -44,12 +44,12 @@ the cell. Useful for checking the detailed MC radiation field in a cell.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.extra|Diag Parameters#diagextra]]: ``True``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.make_ioncycle_tables
@@ -58,12 +58,12 @@ Multi-line description, must keep indentation.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.extra|Diag Parameters#diagextra]]: ``True``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.print_dvds_info
@@ -73,12 +73,12 @@ cells to a file root.dvds.diag.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.extra|Diag Parameters#diagextra]]: ``True``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.save_photons
@@ -87,12 +87,12 @@ Multi-line description, must keep indentation.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.extra|Diag Parameters#diagextra]]: ``True``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.save_extract_photons
@@ -101,12 +101,12 @@ Multi-line description, must keep indentation.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.extra|Diag Parameters#diagextra]]: ``True``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.keep_ioncycle_windsaves
@@ -118,12 +118,12 @@ on (02,03...) for subsequent cycles.
 ##### Type
  Boolean(yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.extra|Diag Parameters#diagextra]]: ``True``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.track_resonant_scatters
@@ -132,12 +132,12 @@ Multi-line description, must keep indentation.
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.extra|Diag Parameters#diagextra]]: ``True``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 # Diag.use_standard_care_factors
@@ -149,7 +149,7 @@ in a cell that a photon can travel
 ##### Type
  Boolean (yes/no)
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.lowest_ion_density_for_photoabs
@@ -167,12 +167,12 @@ this density limit
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.use_standard_care_factors|Diag Parameters#diaguse_standard_care_factors]]: ``False``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.keep_photoabs_in_final_spectra
@@ -183,12 +183,12 @@ default is)
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.use_standard_care_factors|Diag Parameters#diaguse_standard_care_factors]]: ``False``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 
 ## Diag.fractional_distance_photon_may_travel
@@ -205,11 +205,11 @@ distance in a cell.
 
 0 to 1
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.use_standard_care_factors|Diag Parameters#diaguse_standard_care_factors]]: ``False``
 
 
-**File:** diag.c
+**File:** [diag.c](https://github.com/agnwinds/python/blob/master/source/diag.c)
 
 

@@ -13,12 +13,10 @@ See figure 1 of Shlossman & Vitello 1993, ApJ 409,372.
 
 Greater than sv.thetamin
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.acceleration_exponent
@@ -35,12 +33,10 @@ See equation (2) Shlosman & Vitello 1993, ApJ 409, 372.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.diskmin
@@ -57,14 +53,12 @@ See figure 1 of Shlosman & Vitello 1993, ApJ 409,372.
 
 ##### Values
 
-Greater than or equal to :ref:`Central_object.radius`
+Greater than or equal to [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.diskmax
@@ -81,14 +75,12 @@ See figure 1 of Shlosman & Vitello 1993, ApJ 409,372.
 
 ##### Values
 
-Greater than or equal to :ref:`sv.diskmin` (inner radius disk wind)
+Greater than or equal to [[sv.diskmin|sv Parameters#svdiskmin]] (inner radius disk wind)
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.acceleration_length
@@ -105,12 +97,10 @@ Shlosman Vitelo model. See equation (2) Shlosman & Vitelo ApJ (1993),409,372
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.mdot_r_exponent
@@ -124,12 +114,10 @@ See lambda in equation (4) Shlosman & Vitelo,ApJ,1993,409,372.
 
 Greater than or equal to 0. 0 sets a uniform mass loss rate.
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.v_zero_mode
@@ -140,15 +128,19 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>    <dt>fixed</dt>    <dd>Multi-line description, must keep indentation.
-</dd>    <dt>sound_speed</dt>    <dd>Multi-line description, must keep indentation.
-</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>fixed</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+    <dt>sound_speed</dt>
+    <dd>Multi-line description, must keep indentation.
+</dd>
+</dl>
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
+##### Parent(s)
 
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 ## SV.v_zero
@@ -164,12 +156,12 @@ The velocity at the wind base.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[SV.v_zero_mode|SV Parameters#svv_zero_mode]]: ``sound_speed``, ``fixed``
 
 
-**File:** sv.c
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.v_infinity
@@ -187,12 +179,10 @@ See equation (2) Shlosman & Vitello 1993, ApJ 409, 372.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 
 # SV.thetamin
@@ -210,11 +200,9 @@ See figure 1 of Shlossman & Vitello 1993, ApJ, 409, 372.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: SV
-
-
-**File:** sv.c
+* [[Wind.type|Wind Parameters#windtype]]: ``SV``
+**File:** [sv.c](https://github.com/agnwinds/python/blob/master/source/sv.c)
 
 

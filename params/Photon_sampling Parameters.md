@@ -7,10 +7,30 @@ ionization stage of the calculation.
 
 ##### Values
 
-<dl>    <dt>T_star</dt>    <dd>Sets a single band based on the temperature given</dd>    <dt>cv</dt>    <dd>Traditional cv setup</dd>    <dt>yso</dt>    <dd>YSO setup</dd>    <dt>AGN</dt>    <dd>Test for balance matching the bands we have been using for AGN runs</dd>    <dt>min_max_freq</dt>    <dd>Mode 1 sets a single wide band defined by f1 and f2</dd>    <dt>user_bands</dt>    <dd>User-defined bands</dd>    <dt>cloudy_test</dt>    <dd>Set up to compare with cloudy power law table command note
+<dl>
+    <dt>T_star</dt>
+    <dd>Sets a single band based on the temperature given</dd>
+    <dt>cv</dt>
+    <dd>Traditional cv setup</dd>
+    <dt>yso</dt>
+    <dd>YSO setup</dd>
+    <dt>AGN</dt>
+    <dd>Test for balance matching the bands we have been using for AGN runs</dd>
+    <dt>min_max_freq</dt>
+    <dd>Mode 1 sets a single wide band defined by f1 and f2</dd>
+    <dt>user_bands</dt>
+    <dd>User-defined bands</dd>
+    <dt>cloudy_test</dt>
+    <dd>Set up to compare with cloudy power law table command note
 that this also sets up the weight and photon index for the PL, to ensure a continuous distribution
-</dd>    <dt>wide</dt>    <dd>Test for balance to have a really wide frequency range</dd>    <dt>logarithmic</dt>    <dd>Generalized method to set up logarithmic bands</dd></dl>
-**File:** bands.c
+</dd>
+    <dt>wide</dt>
+    <dd>Test for balance to have a really wide frequency range</dd>
+    <dt>logarithmic</dt>
+    <dd>Generalized method to set up logarithmic bands</dd>
+</dl>
+
+**File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 
 ## Photon_sampling.nbands
@@ -25,12 +45,10 @@ wants to customize the bands used for the generation of photons
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: user_bands
-
-
-**File:** bands.c
+* [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: ``user_bands``
+**File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 
 ### Photon_sampling.band_min_frac
@@ -47,12 +65,12 @@ to the luminosity in the energy bands
 
 Greater than 0 and should sum to less than 1 over all bands
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Photon_sampling.nbands|Photon_sampling Parameters#photon_samplingnbands]]: Greater than 0, once per band
 
 
-**File:** bands.c
+**File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 
 ### Photon_sampling.band_boundary
@@ -70,12 +88,12 @@ parameter is request depends upon the number of energies bands being used.
 
 Greater than 0, monotonically increasing
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Photon_sampling.nbands|Photon_sampling Parameters#photon_samplingnbands]]: Greater than 0, once per band
 
 
-**File:** bands.c
+**File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 
 ## Photon_sampling.high_energy_limit
@@ -90,14 +108,12 @@ specifies the high energy limit for the frequencies of photons to be generated.
 
 ##### Values
 
-Greater than :ref:`Photon_sampling.low_energy_limit`
+Greater than [[Photon_sampling.low_energy_limit|Photon_sampling Parameters#photon_samplinglow_energy_limit]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: user_bands
-
-
-**File:** bands.c
+* [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: ``user_bands``
+**File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 
 ## Photon_sampling.low_energy_limit
@@ -115,11 +131,9 @@ bands.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: user_bands
-
-
-**File:** bands.c
+* [[Photon_sampling.approach|Photon_sampling Parameters#photon_samplingapproach]]: ``user_bands``
+**File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
 

@@ -5,18 +5,18 @@ The distance above and below the disk plane of the two point sources used in the
  Double
 
 ##### Unit
- :ref:`Central_object.radius`
+ [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
 ##### Values
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[BH.geometry_for_pl_source|BH Parameters#bhgeometry_for_pl_source]]: ``lamp_post``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 # Central_object.radiation
@@ -26,12 +26,12 @@ This will enable different follow-up questions depending on the system type (AGN
 ##### Type
  Boolean (yes/no)
 
-**Parent(s):**
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``star``, ``binary``, ``previous``, ``agn``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.geometry_for_source
@@ -43,22 +43,28 @@ If the central source in an AGN/BH system is radiating, what geometry should it 
 
 ##### Values
 
-<dl>    <dt>lamp_post</dt>    <dd>The central source radiates from two point sources
+<dl>
+    <dt>lamp_post</dt>
+    <dd>The central source radiates from two point sources
 located on the system axis above and below the disk plane.
 Emission is completely isotropic.
-</dd>    <dt>sphere</dt>    <dd>The central source radiates from a spherical surface with radius [[Central_object.radius|Central_object Parameters#central_objectradius]].
+</dd>
+    <dt>sphere</dt>
+    <dd>The central source radiates from a spherical surface with radius [[Central_object.radius|Central_object Parameters#central_objectradius]].
 Emission is cosine-weighted in the direction of the sphere normal at the point of emission.
 Photons that would be spawned in an extended disk (if [[Disk.type|Disk Parameters#disktype]] is `vertically.extended`)
 are re-generated.
-</dd></dl>
-**Parent(s):**
+</dd>
+</dl>
+
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``agn``
 
 * [[Central_object.radiation|Central_object Parameters#central_objectradiation]]: ``True``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.cloudy.low_energy_break
@@ -78,14 +84,14 @@ parameter defines the energy of the low energy break.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Central_object.radiation|Central_object Parameters#central_objectradiation]]: ``True``
 
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``cloudy``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.cloudy.high_energy_break
@@ -103,9 +109,9 @@ parameter defines the energy of the high energy break.
 
 ##### Values
 
-Greater than :ref:`Central_object.cloudy.low_energy_break`
+Greater than [[Central_object.cloudy.low_energy_break|Central_object Parameters#central_objectcloudylow_energy_break]]
 
-**Parent(s):**
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``agn``
 
@@ -114,7 +120,7 @@ Greater than :ref:`Central_object.cloudy.low_energy_break`
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``cloudy``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.rad_type_in_final_spectrum
@@ -126,36 +132,50 @@ ionisation cycles, however.
 
 ##### Values
 
-<dl>    <dt>bb</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+<dl>
+    <dt>bb</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
 Black-body radiation. The boundary layer radiates as a black-body source with surface luminosity set by its
 effective temperature ([[Central_object.temp|Central_object Parameters#central_objecttemp]]) and resulting in a total luminosity
 proportional to its surface area.
-</dd>    <dt>models</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+</dd>
+    <dt>models</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
 Radiate according to a model. Python can support tabulated models that output with a binned luminosity distribution
 depending on system properties like temperature and gravity. See [[Input_spectra.model_file|Input_spectra Parameters#input_spectramodel_file]]. The total
 luminosity will be set by [[Central_object.luminosity|Central_object Parameters#central_objectluminosity]].
-</dd>    <dt>uniform</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+</dd>
+    <dt>uniform</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
 Photons are generated with a random, uniformly-distributed wavelength between
 [[Spectrum.wavemin|Spectrum Parameters#spectrumwavemin]] and [[Spectrum.wavemax|Spectrum Parameters#spectrumwavemax]]. Can in some cases substitute for a Kurcuz spectrum.
 This mode is only available when generating final spectra.
-</dd>    <dt>brems</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+</dd>
+    <dt>brems</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
 Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
 This was originally developed to allow comparison to spectra generated
 according to Blondin heating and cooling rates.
-</dd>    <dt>cloudy</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+</dd>
+    <dt>cloudy</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
 Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
 The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
 breakpoints the luminosity falls off sharply.
-</dd>    <dt>power</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+</dd>
+    <dt>power</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
 Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
 The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
-</dd></dl>
-**Parent(s):**
+</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Central_object.radiation|Central_object Parameters#central_objectradiation]]: ``True``
 
 
-**File:** python.c
+**File:** [python.c](https://github.com/agnwinds/python/blob/master/source/python.c)
 
 
 ## Central_object.luminosity
@@ -172,7 +192,7 @@ This is defined as the luminosity from 2-10keV.
 
 Greater than 0.
 
-**Parent(s):**
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``agn``
 
@@ -181,7 +201,7 @@ Greater than 0.
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``brems``, ``cloudy``, ``model``, ``power``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 # Central_object.temp
@@ -198,12 +218,12 @@ YSO models. It is also used to help determine the frequency bands in which photo
 
 Greater than zero
 
-**Parent(s):**
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``star``, ``binary``, ``previous``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 # Central_object.rad_type_to_make_wind
@@ -214,27 +234,39 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>    <dt>bb</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+<dl>
+    <dt>bb</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
 Black-body radiation. The boundary layer radiates as a black-body source with surface luminosity set by its
 effective temperature ([[Central_object.temp|Central_object Parameters#central_objecttemp]]) and resulting in a total luminosity
 proportional to its surface area.
-</dd>    <dt>models</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+</dd>
+    <dt>models</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
 Radiate according to a model. Python can support tabulated models that output with a binned luminosity distribution
 depending on system properties like temperature and gravity. See [[Input_spectra.model_file|Input_spectra Parameters#input_spectramodel_file]]. The total
 luminosity will be set by [[Central_object.luminosity|Central_object Parameters#central_objectluminosity]].
-</dd>    <dt>brems</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+</dd>
+    <dt>brems</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
 Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
 This was originally developed to allow comparison to spectra generated
 according to Blondin heating and cooling rates.
-</dd>    <dt>cloudy</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+</dd>
+    <dt>cloudy</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
 Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
 The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
 breakpoints the luminosity falls off sharply.
-</dd>    <dt>power</dt>    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+</dd>
+    <dt>power</dt>
+    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
 Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
 The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
-</dd></dl>
-**File:** setup_star_bh.c
+</dd>
+</dl>
+
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.power_law_cutoff
@@ -252,12 +284,12 @@ it's set globally and also used in `cloudy` broken-power-law emission modes!
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``power``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.bremsstrahlung_alpha
@@ -271,12 +303,12 @@ $L_\nu=\nu^\alpha e^{-h\nu/kT}$
 
 Any - sign is not assumed so use negative if you want negative
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``brems``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.bremsstrahlung_temp
@@ -293,12 +325,12 @@ $L_\nu=\nu^{\alpha} e^{-h\nu/kT}$
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``brems``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.blackbody_temp
@@ -314,14 +346,14 @@ If the AGN/BH is radiating as a black body, what temperature should it radiate a
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``agn``
 
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``bb``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 ## Central_object.power_law_index
@@ -336,12 +368,12 @@ See :ref:`Radiation_types` and :ref:`Boundary_layer.power_law_index`.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``cloudy``, ``power``
 
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 # Central_object.mass
@@ -357,7 +389,7 @@ Mass of the central object. This is very important, affecting wind speeds, gravi
 
 Greater than 0
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 
 # Central_object.radius
@@ -373,6 +405,6 @@ Radius of the central object in the system, e.g the white dwarf or black hole
 
 Greater than 0
 
-**File:** setup_star_bh.c
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
 

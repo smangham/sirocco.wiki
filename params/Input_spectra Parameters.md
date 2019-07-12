@@ -10,25 +10,9 @@ Python actually only reads in the data the first time.
 ##### Type
  String
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: models
-
-* [[Central_object.rad_type_in_final_spectrum|Central_object Parameters#central_objectrad_type_in_final_spectrum]]: models
-
-* [[Disk.rad_type_to_make_wind|Disk Parameters#diskrad_type_to_make_wind]]: models
-
-* [[Disk.rad_type_in_final_spectrum|Disk Parameters#diskrad_type_in_final_spectrum]]: models
-
-* [[Boundary_layer.rad_type_to_make_wind|Boundary_layer Parameters#boundary_layerrad_type_to_make_wind]]: models
-
-* [[Boundary_layer.rad_type_in_final_spectrum|Boundary_layer Parameters#boundary_layerrad_type_in_final_spectrum]]: models
-
-* [[BH.rad_type_to_make_wind|BH Parameters#bhrad_type_to_make_wind]]: models
-
-* [[BH.rad_type_in_final_spectrum|BH Parameters#bhrad_type_in_final_spectrum]]: models
-
-
-**File:** setup.c
+* [[Central_object.rad_type_to_make_wind|Central_object Parameters#central_objectrad_type_to_make_wind]]: ``models``* [[Central_object.rad_type_in_final_spectrum|Central_object Parameters#central_objectrad_type_in_final_spectrum]]: ``models``* [[Disk.rad_type_to_make_wind|Disk Parameters#diskrad_type_to_make_wind]]: ``models``* [[Disk.rad_type_in_final_spectrum|Disk Parameters#diskrad_type_in_final_spectrum]]: ``models``* [[Boundary_layer.rad_type_to_make_wind|Boundary_layer Parameters#boundary_layerrad_type_to_make_wind]]: ``models``* [[Boundary_layer.rad_type_in_final_spectrum|Boundary_layer Parameters#boundary_layerrad_type_in_final_spectrum]]: ``models``* [[BH.rad_type_to_make_wind|BH Parameters#bhrad_type_to_make_wind]]: ``models``* [[BH.rad_type_in_final_spectrum|BH Parameters#bhrad_type_in_final_spectrum]]: ``models``
+**File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
 

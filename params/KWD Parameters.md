@@ -11,12 +11,10 @@ value of 0 sets a uniform mass loss rate.
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 
 # KWD.v_zero
@@ -34,12 +32,10 @@ local sound speed.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 
 # KWD.acceleration_length
@@ -56,12 +52,10 @@ KWD model.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 
 # KWD.rmax
@@ -72,18 +66,16 @@ radii. This has to be greater than rmin.
  Double
 
 ##### Unit
- :ref:`Central_object.radius`
+ [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
 ##### Values
 
-Greater than :ref:`KWD.rmin`
+Greater than [[KWD.rmin|KWD Parameters#kwdrmin]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 
 # KWD.acceleration_exponent
@@ -99,12 +91,10 @@ v(r) = v_0 + (v_inf - v_0) * (1 - R_s/r) ** beta.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 
 # KWD.rmin
@@ -114,18 +104,16 @@ The radius at which the disk wind begins, in units of central object radii.
  Double
 
 ##### Unit
- :ref:`Central_object.radius`
+ [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
 ##### Values
 
 Greater than 1
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 
 # KWD.d
@@ -137,18 +125,16 @@ central object radii) is used as this provides a more natural parameter.
  Double
 
 ##### Unit
- :ref:`Central_object.radius`
+ [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
 ##### Values
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 
 # KWD.v_infinity
@@ -166,11 +152,9 @@ v(r) = v_0 + (v_inf - v_0) * (1 - R_s/r) ** beta.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: kwd
-
-
-**File:** knigge.c
+* [[Wind.type|Wind Parameters#windtype]]: ``kwd``
+**File:** [knigge.c](https://github.com/agnwinds/python/blob/master/source/knigge.c)
 
 

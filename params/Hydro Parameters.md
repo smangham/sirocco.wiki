@@ -12,13 +12,17 @@ the data.
 
 ##### Values
 
-<dl>    <dt>-1</dt>    <dd>use all data</dd>    <dt>X</dt>    <dd>use up to that angle (typically less than 90)</dd></dl>
-**Parent(s):**
+<dl>
+    <dt>-1</dt>
+    <dd>use all data</dd>
+    <dt>X</dt>
+    <dd>use up to that angle (typically less than 90)</dd>
+</dl>
 
-* [[Wind.type|Wind Parameters#windtype]]: hydro
+##### Parent(s)
 
-
-**File:** hydro_import.c
+* [[Wind.type|Wind Parameters#windtype]]: ``hydro``
+**File:** [hydro_import.c](https://github.com/agnwinds/python/blob/master/source/hydro_import.c)
 
 
 # Hydro.file
@@ -27,11 +31,9 @@ Relative path to a hydrodynamic snapshot file to be imported.
 ##### Type
  String
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: hydro
-
-
-**File:** hydro_import.c
+* [[Wind.type|Wind Parameters#windtype]]: ``hydro``
+**File:** [hydro_import.c](https://github.com/agnwinds/python/blob/master/source/hydro_import.c)
 
 

@@ -5,11 +5,11 @@ This is the relative path to the Atomic Data header file on disk. See :ref:`Atom
 ##### Type
  String
 
-**Parent(s):**
+##### Parent(s)
 
 * [[System_type|System_type Parameters#system_type]]: ``AGN``, ``binary``, ``star``
 
 
-**File:** setup_line_transfer.c
+**File:** [setup_line_transfer.c](https://github.com/agnwinds/python/blob/master/source/setup_line_transfer.c)
 
 

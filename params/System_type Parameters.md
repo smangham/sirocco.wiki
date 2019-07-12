@@ -9,9 +9,19 @@ are asked for later.
 
 ##### Values
 
-<dl>    <dt>star</dt>    <dd>System in which the central object is a star or WD</dd>    <dt>binary</dt>    <dd>System with a secondary star, which can occult the central object and disk depending on phase</dd>    <dt>agn</dt>    <dd>AGN or BH binary (currently)</dd>    <dt>previous</dt>    <dd>In this case, one is starting from a previous run with python, and one want to either continue the
+<dl>
+    <dt>star</dt>
+    <dd>System in which the central object is a star or WD</dd>
+    <dt>binary</dt>
+    <dd>System with a secondary star, which can occult the central object and disk depending on phase</dd>
+    <dt>agn</dt>
+    <dd>AGN or BH binary (currently)</dd>
+    <dt>previous</dt>
+    <dd>In this case, one is starting from a previous run with python, and one want to either continue the
 run or change some parameters associated with radiation sources
-</dd></dl>
-**File:** python.c
+</dd>
+</dl>
+
+**File:** [python.c](https://github.com/agnwinds/python/blob/master/source/python.c)
 
 

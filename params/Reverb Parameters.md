@@ -11,15 +11,23 @@ our 'tfpy' Python (no relation) library.
 
 ##### Values
 
-<dl>    <dt>none</dt>    <dd>**Off**
-</dd>    <dt>photon</dt>    <dd>Each photon is assigned an initial path based on its distance from the
+<dl>
+    <dt>none</dt>
+    <dd>**Off**
+</dd>
+    <dt>photon</dt>
+    <dd>Each photon is assigned an initial path based on its distance from the
 central source (assuming emission in the disk and wind is correlated with
 emission from the CO).
-</dd>    <dt>wind</dt>    <dd>CO photons are assigned paths as in Photon mode, disk photons are assigned
+</dd>
+    <dt>wind</dt>
+    <dd>CO photons are assigned paths as in Photon mode, disk photons are assigned
 paths as set by the reverb.disk_type parameter. Photons generated in the
 wind are assigned a path based on the *distribution* of paths of photons
 that have contributed to continuum absorption in that cell.
-</dd>    <dt>matom</dt>    <dd>This works as wind mode, but for a number of specified macro-atom lines
+</dd>
+    <dt>matom</dt>
+    <dd>This works as wind mode, but for a number of specified macro-atom lines
 paths are tracked for those photons who cause a deexcitation into a given
 line. When a photon is emitted in one of those lines, the path is drawn from
 that specific distribution. This distribution is build up not just from the
@@ -31,8 +39,10 @@ made it to check rather than just assuming it would be fine.
 
 This requires that [[Line_transfer|Line_transfer Parameters#line_transfer]] is either ``macro_atoms`` or 
 ``macro_atoms_thermal_trapping``
-</dd></dl>
-**File:** setup_reverb.c
+</dd>
+</dl>
+
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ## Reverb.matom_lines
@@ -49,14 +59,12 @@ simulations.
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Reverb.type|Reverb Parameters#reverbtype]]: matom
-
-* [[Line_transfer|Line_transfer Parameters#line_transfer]]: ``macro_atoms``, ``macro_atoms_thermal_trapping``
+* [[Reverb.type|Reverb Parameters#reverbtype]]: ``matom``* [[Line_transfer|Line_transfer Parameters#line_transfer]]: ``macro_atoms``, ``macro_atoms_thermal_trapping``
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ### Reverb.matom_line
@@ -74,12 +82,12 @@ line is specified as Element:Ion:Upper level:Lower level.
 >0:>0:>1:>0
 
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Reverb.matom_lines|Reverb Parameters#reverbmatom_lines]]: Greater than 0, once per matom line.
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ## Reverb.filter_lines
@@ -91,27 +99,35 @@ file sizes down, and avoid them overwhelming the user.
 
 ##### Values
 
-<dl>    <dt>0</dt>    <dd>**No filtering**
+<dl>
+    <dt>0</dt>
+    <dd>*No filtering*
 
 Include *all* photons that contribute to the spectra in the output
 file. Not recommended as it leads to gargantuan file sizes.
-</dd>    <dt>-1</dt>    <dd>**Filter continuum**
+</dd>
+    <dt>-1</dt>
+    <dd>*Filter continuum*
 
 Include all photons whose last interaction was scatter
 or emission in a line. Recommended setting for exploratory runs where you'd
 like to identify which lines are the easiest to process.
-</dd>    <dt>N</dt>    <dd>**Filter lines**
+</dd>
+    <dt>N</dt>
+    <dd>*Filter lines*
 
-Include N [[reverb.filter_line|reverb Parameters#reverbfilter_line]] entries, each specifying one
+Include N [[Reverb.filter_line|Reverb Parameters#reverbfilter_line]] entries, each specifying one
 line to keep in the output file. If [[reverb.matom_lines|reverb Parameters#reverbmatom_lines]] is >0, all macro-atom
 lines of interest are automatically included in the filter list.
-</dd></dl>
-**Parent(s):**
+</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Reverb.type|Reverb Parameters#reverbtype]]: ``wind``, ``matom``
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ### Reverb.filter_line
@@ -130,12 +146,12 @@ wavelength!
 
 Any valid line index
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Reverb.filter_lines|Reverb Parameters#reverbfilter_lines]]: Greater than 0, once per filer line.
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ## Reverb.path_bins
@@ -154,12 +170,12 @@ bin boundaries show up in the TF.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Reverb.type|Reverb Parameters#reverbtype]]: ``wind``, ``matom``
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ## Reverb.visualisation
@@ -173,20 +189,30 @@ diagnostics.
 
 ##### Values
 
-<dl>    <dt>none</dt>    <dd>No visualisation.
-</dd>    <dt>vtk</dt>    <dd>Mesh visualisation. Outputs mean incident path per cell, photon count per cell, and mean
+<dl>
+    <dt>none</dt>
+    <dd>No visualisation.
+</dd>
+    <dt>vtk</dt>
+    <dd>Mesh visualisation. Outputs mean incident path per cell, photon count per cell, and mean
 observed delay to '.vtk' format, readable using a range of programs including
 (my preferred option) VisIt, available at https://visit.llnl.gov/.
-</dd>    <dt>dump</dt>    <dd>Outputs distributions of paths for continuum heating and each line to a range of 'dump cells'
+</dd>
+    <dt>dump</dt>
+    <dd>Outputs distributions of paths for continuum heating and each line to a range of 'dump cells'
 specified by X & Z position.
-</dd>    <dt>both</dt>    <dd>Outputs both vtk and dump.
-</dd></dl>
-**Parent(s):**
+</dd>
+    <dt>both</dt>
+    <dd>Outputs both vtk and dump.
+</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Reverb.type|Reverb Parameters#reverbtype]]: ``wind``, ``matom``
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ### Reverb.dump_cells
@@ -201,12 +227,12 @@ provided.
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Reverb.visualisation|Reverb Parameters#reverbvisualisation]]: ``wind``, ``matom``
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 #### Reverb.dump_cell
@@ -228,12 +254,12 @@ idenfity where wind locations are.
 >0:>0
 
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Reverb.dump_cells|Reverb Parameters#reverbdump_cells]]: Greater than 0
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ### Reverb.angle_bins
@@ -248,12 +274,12 @@ with larger filesizes.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Reverb.visualisation|Reverb Parameters#reverbvisualisation]]: ``vtk``, ``both``
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 
 ## Reverb.disk_type
@@ -265,16 +291,22 @@ distributions for wind cells.
 
 ##### Values
 
-<dl>    <dt>correlated</dt>    <dd>This mode assumes that disk emission is correlated with the
+<dl>
+    <dt>correlated</dt>
+    <dd>This mode assumes that disk emission is correlated with the
 central source. Photons generated in the disk start with a delay equal to
 the direct distance to the central source. This assumes that the ionisation
 state and luminosity of the disk surface layer is mostly determined by
 unscattered photons from the central source.
-</dd>    <dt>uncorrelated</dt>    <dd>This mode generates photons with a delay of 0 wherever in the
+</dd>
+    <dt>uncorrelated</dt>
+    <dd>This mode generates photons with a delay of 0 wherever in the
 disk they come from. This mode is of slightly questionable use and should be
 ignored in preference to 0 or 2. It will, in practise, generally work out
 similar to type 0 as most of the UV photons are generated close-in to the CO.
-</dd>    <dt>ignore</dt>    <dd>This mode assumes that disk photons do *not* correlate
+</dd>
+    <dt>ignore</dt>
+    <dd>This mode assumes that disk photons do *not* correlate
 with the central source (i.e. disk surface  ionisation state and emissivity is
 driven not by irradiation from the CO but by the mass inflow). This means that
 whilst they contribute to heating the wind, they do not strongly contribute to
@@ -284,12 +316,14 @@ the path distributions in the wind in this mode.
 By removing the (generally) short-delay disk photons from the wind path
 distributions, this will slightly bias them towards the longer delays
 associated with wind self-heating/excitation.
-</dd></dl>
-**Parent(s):**
+</dd>
+</dl>
+
+##### Parent(s)
 
 * [[Reverb.type|Reverb Parameters#reverbtype]]: ``wind``, ``matom``
 
 
-**File:** setup_reverb.c
+**File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
 

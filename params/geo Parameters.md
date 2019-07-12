@@ -7,12 +7,12 @@ Choose the logarithmic scale length for the grid in the x-direction.
 ##### Unit
  cm
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.adjust_grid|Diag Parameters#diagadjust_grid]]: ``True``
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 
 # geo.zlog_scale
@@ -24,11 +24,11 @@ Choose the logarithmic scale length for the grid in the z-direction.
 ##### Unit
  cm
 
-**Parent(s):**
+##### Parent(s)
 
 * [[Diag.adjust_grid|Diag Parameters#diagadjust_grid]]: ``True``
 
 
-**File:** setup_domains.c
+**File:** [setup_domains.c](https://github.com/agnwinds/python/blob/master/source/setup_domains.c)
 
 

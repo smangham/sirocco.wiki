@@ -14,12 +14,10 @@ to be enforced.
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: shell
-
-
-**File:** shell_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``shell``
+**File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
 # Shell.wind.radmax
@@ -33,14 +31,12 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-Greater than :ref:`Shell.wind.radmin`
+Greater than [[Shell.wind.radmin|Shell Parameters#shellwindradmin]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: shell
-
-
-**File:** shell_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``shell``
+**File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
 # Shell.wind_mdot
@@ -58,12 +54,10 @@ the shell
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: shell
-
-
-**File:** shell_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``shell``
+**File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
 # Shell.wind.v_at_rmax
@@ -82,12 +76,10 @@ to be enforced.
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: shell
-
-
-**File:** shell_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``shell``
+**File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
 # Shell.wind.radmin
@@ -104,12 +96,10 @@ The innermost edge of a diagnostic type of wind made up of a single
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: shell
-
-
-**File:** shell_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``shell``
+**File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 
 # Shell.wind.acceleration_exponent
@@ -123,11 +113,9 @@ v(r)=v_o + (v_inf - v_o) (1+R_s/r)**beta for a shell wind.
 
 Greater than or equal to 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: shell
-
-
-**File:** shell_wind.c
+* [[Wind.type|Wind Parameters#windtype]]: ``shell``
+**File:** [shell_wind.c](https://github.com/agnwinds/python/blob/master/source/shell_wind.c)
 
 

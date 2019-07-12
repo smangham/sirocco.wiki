@@ -10,14 +10,12 @@ which the velocity at any radius is proportional to the radius
 
 ##### Values
 
-Greater than or equal to :ref:`Central_object.radius`
+Greater than or equal to [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: homologous
-
-
-**File:** homologous.c
+* [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+**File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
 # Homologous.radmax
@@ -31,14 +29,12 @@ Maximum extent of the homologous wind.
 
 ##### Values
 
-Greater than :ref:`Homologous.radmin`
+Greater than [[Homologous.radmin|Homologous Parameters#homologousradmin]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: homologous
-
-
-**File:** homologous.c
+* [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+**File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
 # Homologous.density_exponent
@@ -52,12 +48,10 @@ a homologous flow as a function of radious.
 
 Greater than 0 for a density that declines with radius
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: homologous
-
-
-**File:** homologous.c
+* [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+**File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
 # Homologous.vbase
@@ -73,12 +67,10 @@ Velocity at the base of the wind
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: homologous
-
-
-**File:** homologous.c
+* [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+**File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 
 # Homologous.boundary_mdot
@@ -97,11 +89,9 @@ the trend in density.
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: homologous
-
-
-**File:** homologous.c
+* [[Wind.type|Wind Parameters#windtype]]: ``homologous``
+**File:** [homologous.c](https://github.com/agnwinds/python/blob/master/source/homologous.c)
 
 

@@ -10,14 +10,12 @@ above the disk.  radmax defines the outer edge of the box.
 
 ##### Values
 
-Greater than :ref:`Central_object.radius`
+Greater than [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: corona
-
-
-**File:** corona.c
+* [[Wind.type|Wind Parameters#windtype]]: ``corona``
+**File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
 # Corona.base_den
@@ -34,12 +32,10 @@ and a scale height
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: corona
-
-
-**File:** corona.c
+* [[Wind.type|Wind Parameters#windtype]]: ``corona``
+**File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
 # Corona.radmin
@@ -54,14 +50,12 @@ above the disk. radmin defines the inner edge of the box.
 
 ##### Values
 
-Greater than :ref:`Central_object.radius`
+Greater than [[Central_object.radius|Central_object Parameters#central_objectradius]]
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: corona
-
-
-**File:** corona.c
+* [[Wind.type|Wind Parameters#windtype]]: ``corona``
+**File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
 # Corona.zmax
@@ -78,12 +72,10 @@ above the disk.  zmax defines the height of the box.
 
 Greater than that the radius of the central object
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: corona
-
-
-**File:** corona.c
+* [[Wind.type|Wind Parameters#windtype]]: ``corona``
+**File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
 # Corona.scale_height
@@ -100,12 +92,10 @@ and a scale height
 
 Greater than 0
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: corona
-
-
-**File:** corona.c
+* [[Wind.type|Wind Parameters#windtype]]: ``corona``
+**File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
 # Corona.vel_frac
@@ -126,11 +116,9 @@ toward the central object).
 
 Any, 0 implies no radial velocity.
 
-**Parent(s):**
+##### Parent(s)
 
-* [[Wind.type|Wind Parameters#windtype]]: corona
-
-
-**File:** corona.c
+* [[Wind.type|Wind Parameters#windtype]]: ``corona``
+**File:** [corona.c](https://github.com/agnwinds/python/blob/master/source/corona.c)
 
 
