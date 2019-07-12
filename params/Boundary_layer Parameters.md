@@ -14,7 +14,7 @@ Says whether the boundary layer will radiate.
 
 ## Boundary_layer.power_law_index
 The exponent 𝛼 in a power law SED applied to an AGN-style power law source for a non-AGN system.
-central source of the form ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
+central source of the form ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha).
 
 See [[Radiation_types|Radiation_types Parameters#radiation_types]] and [[Central_object.power_law_index|Central_object Parameters#central_objectpower_law_index]].
 
@@ -60,7 +60,7 @@ Greater than 0
 
 ## Boundary_layer.power_law_cutoff
 This is a low frequency cutoff for an AGN-style power law spectrum
-of a form ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), as applied to the boundary layer of a star.
+of a form ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha), as applied to the boundary layer of a star.
 It prevents the power-law being applied to low frequencies and giving an odd SED.
 See [[Radiation_types|Radiation_types Parameters#radiation_types]] and [[Boundary_layer.power_law_cutoff|Boundary_layer Parameters#boundary_layerpower_law_cutoff]].
 
@@ -143,7 +143,7 @@ during the cycles used to calculate the wind ionisation state and temperature.
   depending on system properties like temperature and gravity. See [[Input_spectra.model_file|Input_spectra Parameters#input_spectramodel_file]]. The total
   luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
 
-* `power`: Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha). The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
+* `power`: Radiate following a power-law model as ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha). The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
 
 
 ##### Parent(s)

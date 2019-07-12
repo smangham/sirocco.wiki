@@ -1,24 +1,3 @@
-# Central_object.lamp_post_height
-The distance above and below the disk plane of the two point sources used in the lamp-post model.
-
-##### Type
- Double
-
-##### Unit
- [[Central_object.radius|Central_object Parameters#central_objectradius]]
-
-##### Values
-
-Greater than 0
-
-##### Parent(s)
-
-* [[BH.geometry_for_pl_source|BH Parameters#bhgeometry_for_pl_source]]: ``lamp_post``
-
-
-**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
-
-
 # Central_object.radiation
 A booliean variable stating whether of not the central object should radiate.
 This will enable different follow-up questions depending on the system type (AGN/non-AGN).
@@ -58,6 +37,27 @@ If the central source in an AGN/BH system is radiating, what geometry should it 
 * [[System_type|System_type Parameters#system_type]]: ``agn``
 
 * [[Central_object.radiation|Central_object Parameters#central_objectradiation]]: ``True``
+
+
+**File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
+
+
+### Central_object.lamp_post_height
+The distance above and below the disk plane of the two point sources used in the lamp-post model.
+
+##### Type
+ Double
+
+##### Unit
+ [[Central_object.radius|Central_object Parameters#central_objectradius]]
+
+##### Values
+
+Greater than 0
+
+##### Parent(s)
+
+* [[Central_object.geometry_for_source|Central_object Parameters#central_objectgeometry_for_source]]: ``lamp_post``
 
 
 **File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
@@ -144,17 +144,17 @@ ionisation cycles, however.
   This mode is only available when generating final spectra.
 
 * `brems`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-  Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
+  Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha}e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha}e^{-h\nu/kT}).
   This was originally developed to allow comparison to spectra generated
   according to Blondin heating and cooling rates.
 
 * `cloudy`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
   Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
-  The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
+  The SED form is ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha), but beyond the provided high and low energy
   breakpoints the luminosity falls off sharply.
 
 * `power`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-  Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
+  Radiate following a power-law model as ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha).
   The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
 
 
@@ -233,17 +233,17 @@ Multi-line description, must keep indentation.
   luminosity will be set by [[Central_object.luminosity|Central_object Parameters#central_objectluminosity]].
 
 * `brems`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-  Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
+  Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha}e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha}e^{-h\nu/kT}).
   This was originally developed to allow comparison to spectra generated
   according to Blondin heating and cooling rates.
 
 * `cloudy`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
   Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
-  The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
+  The SED form is ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha), but beyond the provided high and low energy
   breakpoints the luminosity falls off sharply.
 
 * `power`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-  Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
+  Radiate following a power-law model as ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha).
   The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
 
 
@@ -275,7 +275,7 @@ Greater than or equal to 0
 
 ## Central_object.bremsstrahlung_alpha
 The frequency exponent 𝛼 in bremstrahlung SED of the form
-![L_\nu=\nu^\alpha e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^\alpha e^{-h\nu/kT})
+![L_\nu=\nu^{}\alpha}e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{}\alpha}e^{-h\nu/kT})
 
 ##### Type
  Double
@@ -294,7 +294,7 @@ Any - sign is not assumed so use negative if you want negative
 
 ## Central_object.bremsstrahlung_temp
 The temperature T in bremstrahlung SED of the form
-![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT})
+![L_\nu=\nu^{\alpha}e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha}e^{-h\nu/kT})
 
 ##### Type
  Double
@@ -338,7 +338,7 @@ Greater than 0
 
 
 ## Central_object.power_law_index
-The exponent 𝛼 in a power law SED applied to a power law source of the form ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
+The exponent 𝛼 in a power law SED applied to a power law source of the form ![L_\nu=K\nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K\nu^\alpha).
 
 See [[Radiation_types|Radiation_types Parameters#radiation_types]] and [[Boundary_layer.power_law_index|Boundary_layer Parameters#boundary_layerpower_law_index]].
 
