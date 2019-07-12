@@ -113,16 +113,14 @@ where the photons was created or where it last scattered
 
 ##### Values
 
-<dl>
-    <dt>all</dt>
-    <dd>Select photons regardless of where they are generated</dd>
-    <dt>below_disk</dt>
-    <dd>Select only photons generated from below (-z) the disk</dd>
-    <dt>above_disk</dt>
-    <dd>Select only photons orginating above the disk</dd>
-    <dt>spherical_region</dt>
-    <dd>Select photons by defining a spherical region</dd>
-</dl>
+* `all`: Select photons regardless of where they are generated
+
+* `below_disk`: Select only photons generated from below (-z) the disk
+
+* `above_disk`: Select only photons orginating above the disk
+
+* `spherical_region`: Select photons by defining a spherical region
+
 
 ##### Parent(s)
 
@@ -231,14 +229,12 @@ frequency bin.
 
 ##### Values
 
-<dl>
-    <dt>flambda</dt>
-    <dd>λF(λ)</dd>
-    <dt>fnu</dt>
-    <dd>νF(ν)</dd>
-    <dt>basic</dt>
-    <dd>F(λ)</dd>
-</dl>
+* `flambda`: λF(λ)
+
+* `fnu`: νF(ν)
+
+* `basic`: F(λ)
+
 
 ##### Parent(s)
 
@@ -261,12 +257,10 @@ diagnostic mode.
 
 ##### Values
 
-<dl>
-    <dt>live.or.die</dt>
-    <dd>Count only those photons that escape within a small angle range towards the observer</dd>
-    <dt>extract</dt>
-    <dd>Extract a component of all photons that scatter towards the observer</dd>
-</dl>
+* `live.or.die`: Count only those photons that escape within a small angle range towards the observer
+
+* `extract`: Extract a component of all photons that scatter towards the observer
+
 
 ##### Parent(s)
 
@@ -327,10 +321,8 @@ The maximum wavelength of the detailed spectra that are to be produced
 
 ##### Values
 
-<dl>
-    <dt>Spectrum.wavemin</dt>
-    <dd>Greater than</dd>
-</dl>
+* `Spectrum.wavemin`: Greater than
+
 
 ##### Parent(s)
 

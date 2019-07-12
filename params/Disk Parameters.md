@@ -29,14 +29,12 @@ Parameter defining whether there is a disk in the system
 
 ##### Values
 
-<dl>
-    <dt>none</dt>
-    <dd>No disk</dd>
-    <dt>flat</dt>
-    <dd>Standard flat disk</dd>
-    <dt>vertically.extended</dt>
-    <dd>Vertically extended disk</dd>
-</dl>
+* `none`: No disk
+
+* `flat`: Standard flat disk
+
+* `vertically.extended`: Vertically extended disk
+
 
 **File:** [setup_disk.c](https://github.com/agnwinds/python/blob/master/source/setup_disk.c)
 
@@ -49,14 +47,10 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>
-    <dt>bb</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>models</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-</dl>
+* `bb`: Multi-line description, must keep indentation.
+
+* `models`: Multi-line description, must keep indentation.
+
 
 ##### Parent(s)
 
@@ -88,16 +82,14 @@ The choice of disk temperature profile
 
 ##### Values
 
-<dl>
-    <dt>standard</dt>
-    <dd>A Shakura - Sunyaev  disk, with a hard inner boundar</dd>
-    <dt>readin</dt>
-    <dd>Read the profile in from a file; the user will be queried for the name of the file</dd>
-    <dt>yso</dt>
-    <dd>YSO???</dd>
-    <dt>analytic</dt>
-    <dd>DEPRECATED??? A profile designed for the situation where the disk is being illuminated by star</dd>
-</dl>
+* `standard`: A Shakura - Sunyaev  disk, with a hard inner boundar
+
+* `readin`: Read the profile in from a file; the user will be queried for the name of the file
+
+* `yso`: YSO???
+
+* `analytic`: DEPRECATED??? A profile designed for the situation where the disk is being illuminated by star
+
 
 ##### Parent(s)
 
@@ -138,7 +130,7 @@ contains the desired profile.
 
 ## Disk.z1
 For a vertically extended the disk, the height of the disk is
-set to be :ref:`Disk.z0` * :ref:`Disk.radmax` * (r/:ref:`Disk.radmax`)**Disk.z1 where Disk.z1
+set to be [[Disk.z0|Disk Parameters#diskz0]] * [[Disk.radmax|Disk Parameters#diskradmax]] * (r/[[Disk.radmax|Disk Parameters#diskradmax]])**Disk.z1 where Disk.z1
 is the power law index
 
 ##### Type
@@ -156,7 +148,7 @@ Greater than 0
 
 ## Disk.z0
 Fractional height at maximum radius.  The physical height at the
-outer disk will be this * :ref:`Disk.radmax`.
+outer disk will be this * [[Disk.radmax|Disk Parameters#diskradmax]].
 
 ##### Type
  Double
@@ -179,17 +171,12 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>
-    <dt>bb</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>models</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>uniform</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-</dl>
+* `bb`: Multi-line description, must keep indentation.
+
+* `models`: Multi-line description, must keep indentation.
+
+* `uniform`: Multi-line description, must keep indentation.
+
 
 ##### Parent(s)
 

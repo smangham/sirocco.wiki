@@ -20,29 +20,20 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>
-    <dt>LTE_te</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>LTE_tr</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>ML93</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>fixed</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>matrix_bb</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>matrix_pow</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>on.the.spot</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-</dl>
+* `LTE_te`: Multi-line description, must keep indentation.
+
+* `LTE_tr`: Multi-line description, must keep indentation.
+
+* `ML93`: Multi-line description, must keep indentation.
+
+* `fixed`: Multi-line description, must keep indentation.
+
+* `matrix_bb`: Multi-line description, must keep indentation.
+
+* `matrix_pow`: Multi-line description, must keep indentation.
+
+* `on.the.spot`: Multi-line description, must keep indentation.
+
 
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 
@@ -121,16 +112,14 @@ The coordinate system used for a describing a component of the wind.
 
 ##### Values
 
-<dl>
-    <dt>spherical</dt>
-    <dd>Spherical</dd>
-    <dt>cylindrical</dt>
-    <dd>Cylindrical</dd>
-    <dt>polar</dt>
-    <dd>Spherical polar</dd>
-    <dt>cyl_var</dt>
-    <dd>Cylindrical varying z</dd>
-</dl>
+* `spherical`: Spherical
+
+* `cylindrical`: Cylindrical
+
+* `polar`: Spherical polar
+
+* `cyl_var`: Cylindrical varying z
+
 
 ##### Parent(s)
 
@@ -217,35 +206,24 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>
-    <dt>SV</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>corona</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>homologous</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>hydro</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>imported</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>kwd</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>shell</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>star</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>yso</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-</dl>
+* `SV`: Multi-line description, must keep indentation.
+
+* `corona`: Multi-line description, must keep indentation.
+
+* `homologous`: Multi-line description, must keep indentation.
+
+* `hydro`: Multi-line description, must keep indentation.
+
+* `imported`: Multi-line description, must keep indentation.
+
+* `kwd`: Multi-line description, must keep indentation.
+
+* `shell`: Multi-line description, must keep indentation.
+
+* `star`: Multi-line description, must keep indentation.
+
+* `yso`: Multi-line description, must keep indentation.
+
 
 ##### Parent(s)
 

@@ -12,12 +12,10 @@ the data.
 
 ##### Values
 
-<dl>
-    <dt>-1</dt>
-    <dd>use all data</dd>
-    <dt>X</dt>
-    <dd>use up to that angle (typically less than 90)</dd>
-</dl>
+* `-1`: use all data
+
+* `X`: use up to that angle (typically less than 90)
+
 
 ##### Parent(s)
 

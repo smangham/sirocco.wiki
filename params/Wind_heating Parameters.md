@@ -6,20 +6,14 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>
-    <dt>adiabatic</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>both</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>none</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>nonthermal</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-</dl>
+* `adiabatic`: Multi-line description, must keep indentation.
+
+* `both`: Multi-line description, must keep indentation.
+
+* `none`: Multi-line description, must keep indentation.
+
+* `nonthermal`: Multi-line description, must keep indentation.
+
 
 **File:** [setup.c](https://github.com/agnwinds/python/blob/master/source/setup.c)
 

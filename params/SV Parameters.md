@@ -128,14 +128,10 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>
-    <dt>fixed</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-    <dt>sound_speed</dt>
-    <dd>Multi-line description, must keep indentation.
-</dd>
-</dl>
+* `fixed`: Multi-line description, must keep indentation.
+
+* `sound_speed`: Multi-line description, must keep indentation.
+
 
 ##### Parent(s)
 

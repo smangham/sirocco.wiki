@@ -36,26 +36,22 @@ This will enable different follow-up questions depending on the system type (AGN
 
 ## Central_object.geometry_for_source
 If the central source in an AGN/BH system is radiating, what geometry should it radiate from?
- This is applicable even for black-body sources, where the *luminosity* depends on :ref:`Central_object.radius`.
+ This is applicable even for black-body sources, where the *luminosity* depends on [[Central_object.radius|Central_object Parameters#central_objectradius]].
 
 ##### Type
  Enumerator
 
 ##### Values
 
-<dl>
-    <dt>lamp_post</dt>
-    <dd>The central source radiates from two point sources
-located on the system axis above and below the disk plane.
-Emission is completely isotropic.
-</dd>
-    <dt>sphere</dt>
-    <dd>The central source radiates from a spherical surface with radius [[Central_object.radius|Central_object Parameters#central_objectradius]].
-Emission is cosine-weighted in the direction of the sphere normal at the point of emission.
-Photons that would be spawned in an extended disk (if [[Disk.type|Disk Parameters#disktype]] is `vertically.extended`)
-are re-generated.
-</dd>
-</dl>
+* `lamp_post`: The central source radiates from two point sources
+  located on the system axis above and below the disk plane.
+  Emission is completely isotropic.
+
+* `sphere`: The central source radiates from a spherical surface with radius [[Central_object.radius|Central_object Parameters#central_objectradius]].
+  Emission is cosine-weighted in the direction of the sphere normal at the point of emission.
+  Photons that would be spawned in an extended disk (if [[Disk.type|Disk Parameters#disktype]] is `vertically.extended`)
+  are re-generated.
+
 
 ##### Parent(s)
 
@@ -132,43 +128,35 @@ ionisation cycles, however.
 
 ##### Values
 
-<dl>
-    <dt>bb</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
-Black-body radiation. The boundary layer radiates as a black-body source with surface luminosity set by its
-effective temperature ([[Central_object.temp|Central_object Parameters#central_objecttemp]]) and resulting in a total luminosity
-proportional to its surface area.
-</dd>
-    <dt>models</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
-Radiate according to a model. Python can support tabulated models that output with a binned luminosity distribution
-depending on system properties like temperature and gravity. See [[Input_spectra.model_file|Input_spectra Parameters#input_spectramodel_file]]. The total
-luminosity will be set by [[Central_object.luminosity|Central_object Parameters#central_objectluminosity]].
-</dd>
-    <dt>uniform</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
-Photons are generated with a random, uniformly-distributed wavelength between
-[[Spectrum.wavemin|Spectrum Parameters#spectrumwavemin]] and [[Spectrum.wavemax|Spectrum Parameters#spectrumwavemax]]. Can in some cases substitute for a Kurcuz spectrum.
-This mode is only available when generating final spectra.
-</dd>
-    <dt>brems</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
-This was originally developed to allow comparison to spectra generated
-according to Blondin heating and cooling rates.
-</dd>
-    <dt>cloudy</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
-The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
-breakpoints the luminosity falls off sharply.
-</dd>
-    <dt>power</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
-The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
-</dd>
-</dl>
+* `bb`: Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+  Black-body radiation. The boundary layer radiates as a black-body source with surface luminosity set by its
+  effective temperature ([[Central_object.temp|Central_object Parameters#central_objecttemp]]) and resulting in a total luminosity
+  proportional to its surface area.
+
+* `models`: Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+  Radiate according to a model. Python can support tabulated models that output with a binned luminosity distribution
+  depending on system properties like temperature and gravity. See [[Input_spectra.model_file|Input_spectra Parameters#input_spectramodel_file]]. The total
+  luminosity will be set by [[Central_object.luminosity|Central_object Parameters#central_objectluminosity]].
+
+* `uniform`: Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+  Photons are generated with a random, uniformly-distributed wavelength between
+  [[Spectrum.wavemin|Spectrum Parameters#spectrumwavemin]] and [[Spectrum.wavemax|Spectrum Parameters#spectrumwavemax]]. Can in some cases substitute for a Kurcuz spectrum.
+  This mode is only available when generating final spectra.
+
+* `brems`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+  Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
+  This was originally developed to allow comparison to spectra generated
+  according to Blondin heating and cooling rates.
+
+* `cloudy`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+  Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
+  The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
+  breakpoints the luminosity falls off sharply.
+
+* `power`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+  Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
+  The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
+
 
 ##### Parent(s)
 
@@ -234,37 +222,30 @@ Multi-line description, must keep indentation.
 
 ##### Values
 
-<dl>
-    <dt>bb</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
-Black-body radiation. The boundary layer radiates as a black-body source with surface luminosity set by its
-effective temperature ([[Central_object.temp|Central_object Parameters#central_objecttemp]]) and resulting in a total luminosity
-proportional to its surface area.
-</dd>
-    <dt>models</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
-Radiate according to a model. Python can support tabulated models that output with a binned luminosity distribution
-depending on system properties like temperature and gravity. See [[Input_spectra.model_file|Input_spectra Parameters#input_spectramodel_file]]. The total
-luminosity will be set by [[Central_object.luminosity|Central_object Parameters#central_objectluminosity]].
-</dd>
-    <dt>brems</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
-This was originally developed to allow comparison to spectra generated
-according to Blondin heating and cooling rates.
-</dd>
-    <dt>cloudy</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
-The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
-breakpoints the luminosity falls off sharply.
-</dd>
-    <dt>power</dt>
-    <dd>Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
-Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
-The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
-</dd>
-</dl>
+* `bb`: Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+  Black-body radiation. The boundary layer radiates as a black-body source with surface luminosity set by its
+  effective temperature ([[Central_object.temp|Central_object Parameters#central_objecttemp]]) and resulting in a total luminosity
+  proportional to its surface area.
+
+* `models`: Available for [[System_type|System_type Parameters#system_type]] of `star` or `binary`.
+  Radiate according to a model. Python can support tabulated models that output with a binned luminosity distribution
+  depending on system properties like temperature and gravity. See [[Input_spectra.model_file|Input_spectra Parameters#input_spectramodel_file]]. The total
+  luminosity will be set by [[Central_object.luminosity|Central_object Parameters#central_objectluminosity]].
+
+* `brems`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+  Central object radiates with SED of a brehmsstralung spectrum as ![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT}).
+  This was originally developed to allow comparison to spectra generated
+  according to Blondin heating and cooling rates.
+
+* `cloudy`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+  Central object radiates with a 'broken' power law, intended largely for testing purposes against Cloudy.
+  The SED form is ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha), but beyond the provided high and low energy
+  breakpoints the luminosity falls off sharply.
+
+* `power`: Available for [[System_type|System_type Parameters#system_type]] of `agn` only.
+  Radiate following a power-law model as ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
+  The total luminosity will be set by [[Boundary_layer.luminosity|Boundary_layer Parameters#boundary_layerluminosity]].
+
 
 **File:** [setup_star_bh.c](https://github.com/agnwinds/python/blob/master/source/setup_star_bh.c)
 
@@ -294,7 +275,7 @@ Greater than or equal to 0
 
 ## Central_object.bremsstrahlung_alpha
 The frequency exponent 𝛼 in bremstrahlung SED of the form
-$L_\nu=\nu^\alpha e^{-h\nu/kT}$
+![L_\nu=\nu^\alpha e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^\alpha e^{-h\nu/kT})
 
 ##### Type
  Double
@@ -313,7 +294,7 @@ Any - sign is not assumed so use negative if you want negative
 
 ## Central_object.bremsstrahlung_temp
 The temperature T in bremstrahlung SED of the form
-$L_\nu=\nu^{\alpha} e^{-h\nu/kT}$
+![L_\nu=\nu^{\alpha} e^{-h\nu/kT}](https://latex.codecogs.com/gif.latex?L_\nu=\nu^{\alpha} e^{-h\nu/kT})
 
 ##### Type
  Double
@@ -357,9 +338,9 @@ Greater than 0
 
 
 ## Central_object.power_law_index
-The exponent 𝛼 in a power law SED applied to a power law source of the form $L_\nu=K \nu^\alpha$.
+The exponent 𝛼 in a power law SED applied to a power law source of the form ![L_\nu=K \nu^\alpha](https://latex.codecogs.com/gif.latex?L_\nu=K \nu^\alpha).
 
-See :ref:`Radiation_types` and :ref:`Boundary_layer.power_law_index`.
+See [[Radiation_types|Radiation_types Parameters#radiation_types]] and [[Boundary_layer.power_law_index|Boundary_layer Parameters#boundary_layerpower_law_index]].
 
 ##### Type
  Double

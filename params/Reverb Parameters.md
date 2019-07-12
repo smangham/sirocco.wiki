@@ -11,36 +11,30 @@ our 'tfpy' Python (no relation) library.
 
 ##### Values
 
-<dl>
-    <dt>none</dt>
-    <dd>**Off**
-</dd>
-    <dt>photon</dt>
-    <dd>Each photon is assigned an initial path based on its distance from the
-central source (assuming emission in the disk and wind is correlated with
-emission from the CO).
-</dd>
-    <dt>wind</dt>
-    <dd>CO photons are assigned paths as in Photon mode, disk photons are assigned
-paths as set by the reverb.disk_type parameter. Photons generated in the
-wind are assigned a path based on the *distribution* of paths of photons
-that have contributed to continuum absorption in that cell.
-</dd>
-    <dt>matom</dt>
-    <dd>This works as wind mode, but for a number of specified macro-atom lines
-paths are tracked for those photons who cause a deexcitation into a given
-line. When a photon is emitted in one of those lines, the path is drawn from
-that specific distribution. This distribution is build up not just from the
-last cycle of the simulation, but from all cycles after the wind achieves
->90% convergence. This is necessary as some lines are poorly-sampled.
+* `none`: **Off**
 
-This mode gives pretty much identical results to wind mode, but at least we
-made it to check rather than just assuming it would be fine.
+* `photon`: Each photon is assigned an initial path based on its distance from the
+  central source (assuming emission in the disk and wind is correlated with
+  emission from the CO).
 
-This requires that [[Line_transfer|Line_transfer Parameters#line_transfer]] is either ``macro_atoms`` or 
-``macro_atoms_thermal_trapping``
-</dd>
-</dl>
+* `wind`: CO photons are assigned paths as in Photon mode, disk photons are assigned
+  paths as set by the reverb.disk_type parameter. Photons generated in the
+  wind are assigned a path based on the *distribution* of paths of photons
+  that have contributed to continuum absorption in that cell.
+
+* `matom`: This works as wind mode, but for a number of specified macro-atom lines
+  paths are tracked for those photons who cause a deexcitation into a given
+  line. When a photon is emitted in one of those lines, the path is drawn from
+  that specific distribution. This distribution is build up not just from the
+  last cycle of the simulation, but from all cycles after the wind achieves
+  >90% convergence. This is necessary as some lines are poorly-sampled.
+  
+  This mode gives pretty much identical results to wind mode, but at least we
+  made it to check rather than just assuming it would be fine.
+  
+  This requires that [[Line_transfer|Line_transfer Parameters#line_transfer]] is either ``macro_atoms`` or 
+  ``macro_atoms_thermal_trapping``
+
 
 **File:** [setup_reverb.c](https://github.com/agnwinds/python/blob/master/source/setup_reverb.c)
 
@@ -99,28 +93,23 @@ file sizes down, and avoid them overwhelming the user.
 
 ##### Values
 
-<dl>
-    <dt>0</dt>
-    <dd>*No filtering*
+* `0`: *No filtering*
+  
+  Include *all* photons that contribute to the spectra in the output
+  file. Not recommended as it leads to gargantuan file sizes.
 
-Include *all* photons that contribute to the spectra in the output
-file. Not recommended as it leads to gargantuan file sizes.
-</dd>
-    <dt>-1</dt>
-    <dd>*Filter continuum*
+* `-1`: *Filter continuum*
+  
+  Include all photons whose last interaction was scatter
+  or emission in a line. Recommended setting for exploratory runs where you'd
+  like to identify which lines are the easiest to process.
 
-Include all photons whose last interaction was scatter
-or emission in a line. Recommended setting for exploratory runs where you'd
-like to identify which lines are the easiest to process.
-</dd>
-    <dt>N</dt>
-    <dd>*Filter lines*
+* `N`: *Filter lines*
+  
+  Include N [[Reverb.filter_line|Reverb Parameters#reverbfilter_line]] entries, each specifying one
+  line to keep in the output file. If [[reverb.matom_lines|reverb Parameters#reverbmatom_lines]] is >0, all macro-atom
+  lines of interest are automatically included in the filter list.
 
-Include N [[Reverb.filter_line|Reverb Parameters#reverbfilter_line]] entries, each specifying one
-line to keep in the output file. If [[reverb.matom_lines|reverb Parameters#reverbmatom_lines]] is >0, all macro-atom
-lines of interest are automatically included in the filter list.
-</dd>
-</dl>
 
 ##### Parent(s)
 
@@ -134,7 +123,7 @@ lines of interest are automatically included in the filter list.
 Line number of one line to include in the output ``.delay_dump`` file. This is
 the python internal line number. It can be found using either the macro-atom
 mode (which prints out the line number once it's found one) or by doing an
-exploratory run with :ref:`reverb.filter_lines` = -1, then looking through the delay
+exploratory run with [[reverb.filter_lines|reverb Parameters#reverbfilter_lines]] = -1, then looking through the delay
 dump file for photons of the right wavelength to see what their line is. This
 should almost certainly be changed to be specified using a species and
 wavelength!
@@ -189,23 +178,17 @@ diagnostics.
 
 ##### Values
 
-<dl>
-    <dt>none</dt>
-    <dd>No visualisation.
-</dd>
-    <dt>vtk</dt>
-    <dd>Mesh visualisation. Outputs mean incident path per cell, photon count per cell, and mean
-observed delay to '.vtk' format, readable using a range of programs including
-(my preferred option) VisIt, available at https://visit.llnl.gov/.
-</dd>
-    <dt>dump</dt>
-    <dd>Outputs distributions of paths for continuum heating and each line to a range of 'dump cells'
-specified by X & Z position.
-</dd>
-    <dt>both</dt>
-    <dd>Outputs both vtk and dump.
-</dd>
-</dl>
+* `none`: No visualisation.
+
+* `vtk`: Mesh visualisation. Outputs mean incident path per cell, photon count per cell, and mean
+  observed delay to '.vtk' format, readable using a range of programs including
+  (my preferred option) VisIt, available at https://visit.llnl.gov/.
+
+* `dump`: Outputs distributions of paths for continuum heating and each line to a range of 'dump cells'
+  specified by X & Z position.
+
+* `both`: Outputs both vtk and dump.
+
 
 ##### Parent(s)
 
@@ -217,7 +200,7 @@ specified by X & Z position.
 
 ### Reverb.dump_cells
 Number of cells to dump. When dumping the path distribution info for a range
-of cells, this specifies the number of lines of :ref:`Reverb.dump_cell` that will be
+of cells, this specifies the number of lines of [[Reverb.dump_cell|Reverb Parameters#reverbdump_cell]] that will be
 provided.
 
 ##### Type
@@ -291,33 +274,28 @@ distributions for wind cells.
 
 ##### Values
 
-<dl>
-    <dt>correlated</dt>
-    <dd>This mode assumes that disk emission is correlated with the
-central source. Photons generated in the disk start with a delay equal to
-the direct distance to the central source. This assumes that the ionisation
-state and luminosity of the disk surface layer is mostly determined by
-unscattered photons from the central source.
-</dd>
-    <dt>uncorrelated</dt>
-    <dd>This mode generates photons with a delay of 0 wherever in the
-disk they come from. This mode is of slightly questionable use and should be
-ignored in preference to 0 or 2. It will, in practise, generally work out
-similar to type 0 as most of the UV photons are generated close-in to the CO.
-</dd>
-    <dt>ignore</dt>
-    <dd>This mode assumes that disk photons do *not* correlate
-with the central source (i.e. disk surface  ionisation state and emissivity is
-driven not by irradiation from the CO but by the mass inflow). This means that
-whilst they contribute to heating the wind, they do not strongly contribute to
-the lags for a given line. Photons generated by the disk do not contribute to
-the path distributions in the wind in this mode.
+* `correlated`: This mode assumes that disk emission is correlated with the
+  central source. Photons generated in the disk start with a delay equal to
+  the direct distance to the central source. This assumes that the ionisation
+  state and luminosity of the disk surface layer is mostly determined by
+  unscattered photons from the central source.
 
-By removing the (generally) short-delay disk photons from the wind path
-distributions, this will slightly bias them towards the longer delays
-associated with wind self-heating/excitation.
-</dd>
-</dl>
+* `uncorrelated`: This mode generates photons with a delay of 0 wherever in the
+  disk they come from. This mode is of slightly questionable use and should be
+  ignored in preference to 0 or 2. It will, in practise, generally work out
+  similar to type 0 as most of the UV photons are generated close-in to the CO.
+
+* `ignore`: This mode assumes that disk photons do *not* correlate
+  with the central source (i.e. disk surface  ionisation state and emissivity is
+  driven not by irradiation from the CO but by the mass inflow). This means that
+  whilst they contribute to heating the wind, they do not strongly contribute to
+  the lags for a given line. Photons generated by the disk do not contribute to
+  the path distributions in the wind in this mode.
+  
+  By removing the (generally) short-delay disk photons from the wind path
+  distributions, this will slightly bias them towards the longer delays
+  associated with wind self-heating/excitation.
+
 
 ##### Parent(s)
 

@@ -7,28 +7,25 @@ ionization stage of the calculation.
 
 ##### Values
 
-<dl>
-    <dt>T_star</dt>
-    <dd>Sets a single band based on the temperature given</dd>
-    <dt>cv</dt>
-    <dd>Traditional cv setup</dd>
-    <dt>yso</dt>
-    <dd>YSO setup</dd>
-    <dt>AGN</dt>
-    <dd>Test for balance matching the bands we have been using for AGN runs</dd>
-    <dt>min_max_freq</dt>
-    <dd>Mode 1 sets a single wide band defined by f1 and f2</dd>
-    <dt>user_bands</dt>
-    <dd>User-defined bands</dd>
-    <dt>cloudy_test</dt>
-    <dd>Set up to compare with cloudy power law table command note
-that this also sets up the weight and photon index for the PL, to ensure a continuous distribution
-</dd>
-    <dt>wide</dt>
-    <dd>Test for balance to have a really wide frequency range</dd>
-    <dt>logarithmic</dt>
-    <dd>Generalized method to set up logarithmic bands</dd>
-</dl>
+* `T_star`: Sets a single band based on the temperature given
+
+* `cv`: Traditional cv setup
+
+* `yso`: YSO setup
+
+* `AGN`: Test for balance matching the bands we have been using for AGN runs
+
+* `min_max_freq`: Mode 1 sets a single wide band defined by f1 and f2
+
+* `user_bands`: User-defined bands
+
+* `cloudy_test`: Set up to compare with cloudy power law table command note
+  that this also sets up the weight and photon index for the PL, to ensure a continuous distribution
+
+* `wide`: Test for balance to have a really wide frequency range
+
+* `logarithmic`: Generalized method to set up logarithmic bands
+
 
 **File:** [bands.c](https://github.com/agnwinds/python/blob/master/source/bands.c)
 
